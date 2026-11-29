@@ -1,15 +1,15 @@
 {
-  "run_utc": "2026-11-28T15:09:51.175158+00:00",
-  "latest_run_date": "2026-11-28",
+  "run_utc": "2026-11-29T15:11:39.670964+00:00",
+  "latest_run_date": "2026-11-29",
   "earliest_raw_date": "2026-11-21",
-  "successful_run_days": 8,
-  "open_postings": 1036,
-  "open_us_postings": 2899,
-  "open_all_postings": 5240,
-  "new_today": 101,
-  "removed_today": 118,
-  "new_all_today": 239,
-  "removed_all_today": 337,
+  "successful_run_days": 9,
+  "open_postings": 839,
+  "open_us_postings": 2521,
+  "open_all_postings": 4822,
+  "new_today": 2,
+  "removed_today": 244,
+  "new_all_today": 17,
+  "removed_all_today": 501,
   "first_run_postings": 5267,
   "sources": [
     {
@@ -20,7 +20,7 @@
       "ok": true,
       "item_count": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-28T15:08:00.869412+00:00",
+      "fetched_at_utc": "2026-11-29T15:09:56.422084+00:00",
       "salary_enriched": 0
     },
     {
@@ -31,7 +31,7 @@
       "ok": true,
       "item_count": 165,
       "error": "",
-      "fetched_at_utc": "2026-11-28T15:08:00.869412+00:00",
+      "fetched_at_utc": "2026-11-29T15:09:56.422084+00:00",
       "salary_enriched": 0
     },
     {
@@ -42,7 +42,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-11-28T15:08:00.869412+00:00",
+      "fetched_at_utc": "2026-11-29T15:09:56.422084+00:00",
       "salary_enriched": 0
     },
     {
@@ -53,7 +53,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-11-28T15:08:00.869412+00:00",
+      "fetched_at_utc": "2026-11-29T15:09:56.422084+00:00",
       "salary_enriched": 0
     },
     {
@@ -64,7 +64,7 @@
       "ok": true,
       "item_count": 100,
       "error": "",
-      "fetched_at_utc": "2026-11-28T15:08:00.869412+00:00",
+      "fetched_at_utc": "2026-11-29T15:09:56.422084+00:00",
       "salary_enriched": 0
     },
     {
@@ -75,7 +75,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-11-28T15:08:00.869412+00:00",
+      "fetched_at_utc": "2026-11-29T15:09:56.422084+00:00",
       "salary_enriched": 0
     },
     {
@@ -84,9 +84,9 @@
       "ats": "Oracle",
       "endpoint": "https://hdpc.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
       "ok": true,
-      "item_count": 183,
+      "item_count": 181,
       "error": "",
-      "fetched_at_utc": "2026-11-28T15:08:00.869412+00:00",
+      "fetched_at_utc": "2026-11-29T15:09:56.422084+00:00",
       "salary_enriched": 0
     },
     {
@@ -97,7 +97,7 @@
       "ok": true,
       "item_count": 100,
       "error": "",
-      "fetched_at_utc": "2026-11-28T15:08:00.869412+00:00",
+      "fetched_at_utc": "2026-11-29T15:09:56.422084+00:00",
       "salary_enriched": 0
     },
     {
@@ -108,7 +108,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-11-28T15:08:00.869412+00:00",
+      "fetched_at_utc": "2026-11-29T15:09:56.422084+00:00",
       "salary_enriched": 0
     },
     {
@@ -117,9 +117,9 @@
       "ats": "Phenom",
       "endpoint": "https://careers.usbank.com/widgets",
       "ok": true,
-      "item_count": 400,
+      "item_count": 0,
       "error": "",
-      "fetched_at_utc": "2026-11-28T15:08:00.869412+00:00",
+      "fetched_at_utc": "2026-11-29T15:09:56.422084+00:00",
       "salary_enriched": 0
     },
     {
@@ -130,7 +130,7 @@
       "ok": true,
       "item_count": 1000,
       "error": "",
-      "fetched_at_utc": "2026-11-28T15:08:00.869412+00:00",
+      "fetched_at_utc": "2026-11-29T15:09:56.422084+00:00",
       "salary_enriched": 0
     },
     {
@@ -141,7 +141,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-11-28T15:08:00.869412+00:00",
+      "fetched_at_utc": "2026-11-29T15:09:56.422084+00:00",
       "salary_enriched": 0
     },
     {
@@ -150,9 +150,9 @@
       "ats": "Oracle",
       "endpoint": "https://egug.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
       "ok": true,
-      "item_count": 362,
+      "item_count": 348,
       "error": "",
-      "fetched_at_utc": "2026-11-28T15:08:00.869412+00:00",
+      "fetched_at_utc": "2026-11-29T15:09:56.422084+00:00",
       "salary_enriched": 0
     },
     {
@@ -163,7 +163,7 @@
       "ok": true,
       "item_count": 331,
       "error": "",
-      "fetched_at_utc": "2026-11-28T15:08:00.869412+00:00",
+      "fetched_at_utc": "2026-11-29T15:09:56.422084+00:00",
       "salary_enriched": 0
     },
     {
@@ -174,7 +174,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-11-28T15:08:00.869412+00:00",
+      "fetched_at_utc": "2026-11-29T15:09:56.422084+00:00",
       "salary_enriched": 0
     }
   ]
