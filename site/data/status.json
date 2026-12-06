@@ -1,15 +1,15 @@
 {
-  "run_utc": "2026-12-05T15:18:02.736662+00:00",
-  "latest_run_date": "2026-12-05",
+  "run_utc": "2026-12-06T15:20:34.035471+00:00",
+  "latest_run_date": "2026-12-06",
   "earliest_raw_date": "2026-11-21",
-  "successful_run_days": 14,
-  "open_postings": 1012,
-  "open_us_postings": 2992,
-  "open_all_postings": 5144,
-  "new_today": 148,
-  "removed_today": 125,
-  "new_all_today": 486,
-  "removed_all_today": 564,
+  "successful_run_days": 15,
+  "open_postings": 1025,
+  "open_us_postings": 2988,
+  "open_all_postings": 5128,
+  "new_today": 24,
+  "removed_today": 53,
+  "new_all_today": 40,
+  "removed_all_today": 126,
   "first_run_postings": 5267,
   "sources": [
     {
@@ -20,7 +20,7 @@
       "ok": true,
       "item_count": 200,
       "error": "",
-      "fetched_at_utc": "2026-12-05T15:16:29.195093+00:00",
+      "fetched_at_utc": "2026-12-06T15:18:54.255062+00:00",
       "salary_enriched": 0
     },
     {
@@ -31,7 +31,7 @@
       "ok": true,
       "item_count": 190,
       "error": "",
-      "fetched_at_utc": "2026-12-05T15:16:29.195093+00:00",
+      "fetched_at_utc": "2026-12-06T15:18:54.255062+00:00",
       "salary_enriched": 0
     },
     {
@@ -42,7 +42,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-05T15:16:29.195093+00:00",
+      "fetched_at_utc": "2026-12-06T15:18:54.255062+00:00",
       "salary_enriched": 0
     },
     {
@@ -53,7 +53,7 @@
       "ok": false,
       "item_count": 0,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "fetched_at_utc": "2026-12-05T15:16:29.195093+00:00"
+      "fetched_at_utc": "2026-12-06T15:18:54.255062+00:00"
     },
     {
       "id": "citi",
@@ -63,7 +63,7 @@
       "ok": true,
       "item_count": 100,
       "error": "",
-      "fetched_at_utc": "2026-12-05T15:16:29.195093+00:00",
+      "fetched_at_utc": "2026-12-06T15:18:54.255062+00:00",
       "salary_enriched": 0
     },
     {
@@ -74,7 +74,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-05T15:16:29.195093+00:00",
+      "fetched_at_utc": "2026-12-06T15:18:54.255062+00:00",
       "salary_enriched": 0
     },
     {
@@ -85,7 +85,7 @@
       "ok": true,
       "item_count": 156,
       "error": "",
-      "fetched_at_utc": "2026-12-05T15:16:29.195093+00:00",
+      "fetched_at_utc": "2026-12-06T15:18:54.255062+00:00",
       "salary_enriched": 0
     },
     {
@@ -96,7 +96,7 @@
       "ok": true,
       "item_count": 100,
       "error": "",
-      "fetched_at_utc": "2026-12-05T15:16:29.195093+00:00",
+      "fetched_at_utc": "2026-12-06T15:18:54.255062+00:00",
       "salary_enriched": 0
     },
     {
@@ -107,7 +107,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-05T15:16:29.195093+00:00",
+      "fetched_at_utc": "2026-12-06T15:18:54.255062+00:00",
       "salary_enriched": 0
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-05T15:16:29.195093+00:00",
+      "fetched_at_utc": "2026-12-06T15:18:54.255062+00:00",
       "salary_enriched": 0
     },
     {
@@ -127,9 +127,9 @@
       "ats": "Phenom",
       "endpoint": "https://careers.statestreet.com/widgets",
       "ok": true,
-      "item_count": 929,
+      "item_count": 921,
       "error": "",
-      "fetched_at_utc": "2026-12-05T15:16:29.195093+00:00",
+      "fetched_at_utc": "2026-12-06T15:18:54.255062+00:00",
       "salary_enriched": 0
     },
     {
@@ -140,7 +140,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-05T15:16:29.195093+00:00",
+      "fetched_at_utc": "2026-12-06T15:18:54.255062+00:00",
       "salary_enriched": 0
     },
     {
@@ -149,9 +149,9 @@
       "ats": "Oracle",
       "endpoint": "https://egug.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
       "ok": true,
-      "item_count": 354,
+      "item_count": 347,
       "error": "",
-      "fetched_at_utc": "2026-12-05T15:16:29.195093+00:00",
+      "fetched_at_utc": "2026-12-06T15:18:54.255062+00:00",
       "salary_enriched": 0
     },
     {
@@ -162,7 +162,7 @@
       "ok": true,
       "item_count": 315,
       "error": "",
-      "fetched_at_utc": "2026-12-05T15:16:29.195093+00:00",
+      "fetched_at_utc": "2026-12-06T15:18:54.255062+00:00",
       "salary_enriched": 0
     },
     {
@@ -173,7 +173,7 @@
       "ok": false,
       "item_count": 0,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "fetched_at_utc": "2026-12-05T15:16:29.195093+00:00"
+      "fetched_at_utc": "2026-12-06T15:18:54.255062+00:00"
     }
   ]
 }
