@@ -1,15 +1,15 @@
 {
-  "run_utc": "2026-12-15T00:44:07.242224+00:00",
-  "latest_run_date": "2026-12-15",
+  "run_utc": "2026-12-16T01:58:51.860604+00:00",
+  "latest_run_date": "2026-12-16",
   "earliest_raw_date": "2026-11-21",
-  "successful_run_days": 23,
-  "open_postings": 1096,
-  "open_us_postings": 2917,
-  "open_all_postings": 5071,
-  "new_today": 140,
-  "removed_today": 258,
-  "new_all_today": 611,
-  "removed_all_today": 793,
+  "successful_run_days": 24,
+  "open_postings": 1088,
+  "open_us_postings": 2966,
+  "open_all_postings": 5113,
+  "new_today": 207,
+  "removed_today": 255,
+  "new_all_today": 784,
+  "removed_all_today": 901,
   "first_run_postings": 5267,
   "sources": [
     {
@@ -20,7 +20,7 @@
       "ok": true,
       "item_count": 200,
       "error": "",
-      "fetched_at_utc": "2026-12-15T00:42:30.290115+00:00",
+      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
       "salary_enriched": 0
     },
     {
@@ -29,9 +29,9 @@
       "ats": "Jibe",
       "endpoint": "https://join.stifel.com/api/jobs",
       "ok": true,
-      "item_count": 187,
+      "item_count": 190,
       "error": "",
-      "fetched_at_utc": "2026-12-15T00:42:30.290115+00:00",
+      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
       "salary_enriched": 0
     },
     {
@@ -42,7 +42,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-15T00:42:30.290115+00:00",
+      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
       "salary_enriched": 0
     },
     {
@@ -53,7 +53,7 @@
       "ok": false,
       "item_count": 0,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "fetched_at_utc": "2026-12-15T00:42:30.290115+00:00"
+      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00"
     },
     {
       "id": "citi",
@@ -63,7 +63,7 @@
       "ok": true,
       "item_count": 100,
       "error": "",
-      "fetched_at_utc": "2026-12-15T00:42:30.290115+00:00",
+      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
       "salary_enriched": 0
     },
     {
@@ -74,7 +74,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-15T00:42:30.290115+00:00",
+      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
       "salary_enriched": 0
     },
     {
@@ -83,9 +83,9 @@
       "ats": "Oracle",
       "endpoint": "https://hdpc.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
       "ok": true,
-      "item_count": 155,
+      "item_count": 154,
       "error": "",
-      "fetched_at_utc": "2026-12-15T00:42:30.290115+00:00",
+      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
       "salary_enriched": 0
     },
     {
@@ -96,7 +96,7 @@
       "ok": true,
       "item_count": 100,
       "error": "",
-      "fetched_at_utc": "2026-12-15T00:42:30.290115+00:00",
+      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
       "salary_enriched": 0
     },
     {
@@ -107,7 +107,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-15T00:42:30.290115+00:00",
+      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
       "salary_enriched": 0
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-15T00:42:30.290115+00:00",
+      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
       "salary_enriched": 0
     },
     {
@@ -127,9 +127,9 @@
       "ats": "Phenom",
       "endpoint": "https://careers.statestreet.com/widgets",
       "ok": true,
-      "item_count": 882,
+      "item_count": 892,
       "error": "",
-      "fetched_at_utc": "2026-12-15T00:42:30.290115+00:00",
+      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
       "salary_enriched": 0
     },
     {
@@ -140,7 +140,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-15T00:42:30.290115+00:00",
+      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
       "salary_enriched": 0
     },
     {
@@ -149,9 +149,9 @@
       "ats": "Oracle",
       "endpoint": "https://egug.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
       "ok": true,
-      "item_count": 347,
+      "item_count": 364,
       "error": "",
-      "fetched_at_utc": "2026-12-15T00:42:30.290115+00:00",
+      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
       "salary_enriched": 0
     },
     {
@@ -160,9 +160,9 @@
       "ats": "Workday",
       "endpoint": "https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs",
       "ok": true,
-      "item_count": 310,
+      "item_count": 314,
       "error": "",
-      "fetched_at_utc": "2026-12-15T00:42:30.290115+00:00",
+      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
       "salary_enriched": 0
     },
     {
@@ -173,7 +173,7 @@
       "ok": false,
       "item_count": 0,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "fetched_at_utc": "2026-12-15T00:42:30.290115+00:00"
+      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00"
     }
   ]
 }
