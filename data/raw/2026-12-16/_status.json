@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-16",
-  "run_utc": "2026-12-16T01:57:00.244256+00:00",
+  "run_utc": "2026-12-16T16:45:01.370386+00:00",
   "pipeline_ok": true,
   "raw_file_count": 13,
   "sources": [
@@ -12,7 +12,7 @@
       "ok": true,
       "item_count": 200,
       "error": "",
-      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
+      "fetched_at_utc": "2026-12-16T16:45:01.370386+00:00",
       "salary_enriched": 0
     },
     {
@@ -21,9 +21,9 @@
       "ats": "Jibe",
       "endpoint": "https://join.stifel.com/api/jobs",
       "ok": true,
-      "item_count": 190,
+      "item_count": 189,
       "error": "",
-      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
+      "fetched_at_utc": "2026-12-16T16:45:01.370386+00:00",
       "salary_enriched": 0
     },
     {
@@ -34,7 +34,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
+      "fetched_at_utc": "2026-12-16T16:45:01.370386+00:00",
       "salary_enriched": 0
     },
     {
@@ -45,7 +45,7 @@
       "ok": false,
       "item_count": 0,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00"
+      "fetched_at_utc": "2026-12-16T16:45:01.370386+00:00"
     },
     {
       "id": "citi",
@@ -55,7 +55,7 @@
       "ok": true,
       "item_count": 100,
       "error": "",
-      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
+      "fetched_at_utc": "2026-12-16T16:45:01.370386+00:00",
       "salary_enriched": 0
     },
     {
@@ -66,7 +66,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
+      "fetched_at_utc": "2026-12-16T16:45:01.370386+00:00",
       "salary_enriched": 0
     },
     {
@@ -75,9 +75,9 @@
       "ats": "Oracle",
       "endpoint": "https://hdpc.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
       "ok": true,
-      "item_count": 154,
+      "item_count": 150,
       "error": "",
-      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
+      "fetched_at_utc": "2026-12-16T16:45:01.370386+00:00",
       "salary_enriched": 0
     },
     {
@@ -88,7 +88,7 @@
       "ok": true,
       "item_count": 100,
       "error": "",
-      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
+      "fetched_at_utc": "2026-12-16T16:45:01.370386+00:00",
       "salary_enriched": 0
     },
     {
@@ -99,7 +99,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
+      "fetched_at_utc": "2026-12-16T16:45:01.370386+00:00",
       "salary_enriched": 0
     },
     {
@@ -110,7 +110,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
+      "fetched_at_utc": "2026-12-16T16:45:01.370386+00:00",
       "salary_enriched": 0
     },
     {
@@ -119,9 +119,9 @@
       "ats": "Phenom",
       "endpoint": "https://careers.statestreet.com/widgets",
       "ok": true,
-      "item_count": 892,
+      "item_count": 903,
       "error": "",
-      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
+      "fetched_at_utc": "2026-12-16T16:45:01.370386+00:00",
       "salary_enriched": 0
     },
     {
@@ -132,7 +132,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
+      "fetched_at_utc": "2026-12-16T16:45:01.370386+00:00",
       "salary_enriched": 0
     },
     {
@@ -141,9 +141,9 @@
       "ats": "Oracle",
       "endpoint": "https://egug.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
       "ok": true,
-      "item_count": 364,
+      "item_count": 379,
       "error": "",
-      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
+      "fetched_at_utc": "2026-12-16T16:45:01.370386+00:00",
       "salary_enriched": 0
     },
     {
@@ -152,9 +152,9 @@
       "ats": "Workday",
       "endpoint": "https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs",
       "ok": true,
-      "item_count": 314,
+      "item_count": 317,
       "error": "",
-      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00",
+      "fetched_at_utc": "2026-12-16T16:45:01.370386+00:00",
       "salary_enriched": 0
     },
     {
@@ -165,7 +165,7 @@
       "ok": false,
       "item_count": 0,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "fetched_at_utc": "2026-12-16T01:57:00.244256+00:00"
+      "fetched_at_utc": "2026-12-16T16:45:01.370386+00:00"
     }
   ]
 }
