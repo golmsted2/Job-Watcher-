@@ -1,15 +1,15 @@
 {
-  "run_utc": "2026-12-21T14:28:41.859129+00:00",
-  "latest_run_date": "2026-12-21",
+  "run_utc": "2026-12-22T13:38:44.208452+00:00",
+  "latest_run_date": "2026-12-22",
   "earliest_raw_date": "2026-11-21",
-  "successful_run_days": 29,
-  "open_postings": 1025,
-  "open_us_postings": 2864,
-  "open_all_postings": 5136,
-  "new_today": 18,
-  "removed_today": 75,
-  "new_all_today": 246,
-  "removed_all_today": 337,
+  "successful_run_days": 30,
+  "open_postings": 1035,
+  "open_us_postings": 2871,
+  "open_all_postings": 5142,
+  "new_today": 163,
+  "removed_today": 185,
+  "new_all_today": 556,
+  "removed_all_today": 691,
   "first_run_postings": 5267,
   "sources": [
     {
@@ -20,7 +20,7 @@
       "ok": true,
       "item_count": 200,
       "error": "",
-      "fetched_at_utc": "2026-12-21T14:23:45.857216+00:00",
+      "fetched_at_utc": "2026-12-22T13:33:54.706662+00:00",
       "salary_enriched": 0
     },
     {
@@ -31,7 +31,7 @@
       "ok": false,
       "item_count": 0,
       "error": "URLError: <urlopen error timed out>",
-      "fetched_at_utc": "2026-12-21T14:23:45.857216+00:00"
+      "fetched_at_utc": "2026-12-22T13:33:54.706662+00:00"
     },
     {
       "id": "jpmorgan-chase",
@@ -41,7 +41,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-21T14:23:45.857216+00:00",
+      "fetched_at_utc": "2026-12-22T13:33:54.706662+00:00",
       "salary_enriched": 0
     },
     {
@@ -52,7 +52,7 @@
       "ok": false,
       "item_count": 0,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "fetched_at_utc": "2026-12-21T14:23:45.857216+00:00"
+      "fetched_at_utc": "2026-12-22T13:33:54.706662+00:00"
     },
     {
       "id": "citi",
@@ -62,7 +62,7 @@
       "ok": true,
       "item_count": 100,
       "error": "",
-      "fetched_at_utc": "2026-12-21T14:23:45.857216+00:00",
+      "fetched_at_utc": "2026-12-22T13:33:54.706662+00:00",
       "salary_enriched": 0
     },
     {
@@ -73,7 +73,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-21T14:23:45.857216+00:00",
+      "fetched_at_utc": "2026-12-22T13:33:54.706662+00:00",
       "salary_enriched": 0
     },
     {
@@ -84,7 +84,7 @@
       "ok": true,
       "item_count": 142,
       "error": "",
-      "fetched_at_utc": "2026-12-21T14:23:45.857216+00:00",
+      "fetched_at_utc": "2026-12-22T13:33:54.706662+00:00",
       "salary_enriched": 0
     },
     {
@@ -95,7 +95,7 @@
       "ok": true,
       "item_count": 100,
       "error": "",
-      "fetched_at_utc": "2026-12-21T14:23:45.857216+00:00",
+      "fetched_at_utc": "2026-12-22T13:33:54.706662+00:00",
       "salary_enriched": 0
     },
     {
@@ -106,7 +106,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-21T14:23:45.857216+00:00",
+      "fetched_at_utc": "2026-12-22T13:33:54.706662+00:00",
       "salary_enriched": 0
     },
     {
@@ -117,7 +117,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-21T14:23:45.857216+00:00",
+      "fetched_at_utc": "2026-12-22T13:33:54.706662+00:00",
       "salary_enriched": 0
     },
     {
@@ -126,9 +126,9 @@
       "ats": "Phenom",
       "endpoint": "https://careers.statestreet.com/widgets",
       "ok": true,
-      "item_count": 908,
+      "item_count": 917,
       "error": "",
-      "fetched_at_utc": "2026-12-21T14:23:45.857216+00:00",
+      "fetched_at_utc": "2026-12-22T13:33:54.706662+00:00",
       "salary_enriched": 0
     },
     {
@@ -139,7 +139,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-21T14:23:45.857216+00:00",
+      "fetched_at_utc": "2026-12-22T13:33:54.706662+00:00",
       "salary_enriched": 0
     },
     {
@@ -148,9 +148,9 @@
       "ats": "Oracle",
       "endpoint": "https://egug.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
       "ok": true,
-      "item_count": 388,
+      "item_count": 367,
       "error": "",
-      "fetched_at_utc": "2026-12-21T14:23:45.857216+00:00",
+      "fetched_at_utc": "2026-12-22T13:33:54.706662+00:00",
       "salary_enriched": 0
     },
     {
@@ -159,9 +159,9 @@
       "ats": "Workday",
       "endpoint": "https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs",
       "ok": true,
-      "item_count": 320,
+      "item_count": 327,
       "error": "",
-      "fetched_at_utc": "2026-12-21T14:23:45.857216+00:00",
+      "fetched_at_utc": "2026-12-22T13:33:54.706662+00:00",
       "salary_enriched": 0
     },
     {
@@ -172,7 +172,7 @@
       "ok": false,
       "item_count": 0,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "fetched_at_utc": "2026-12-21T14:23:45.857216+00:00"
+      "fetched_at_utc": "2026-12-22T13:33:54.706662+00:00"
     }
   ]
 }

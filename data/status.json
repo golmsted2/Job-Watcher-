@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-21T14:28:41.859129+00:00",
+  "run_time": "2026-12-22T13:38:44.208452+00:00",
   "first_run_date": "2026-11-21",
-  "days_with_success": 29,
-  "open": 5136,
-  "new_today": 246,
-  "removed_today": 337,
+  "days_with_success": 30,
+  "open": 5142,
+  "new_today": 556,
+  "removed_today": 691,
   "sources": [
     {
       "name": "Edward Jones",
@@ -59,7 +59,7 @@
     {
       "name": "State Street",
       "ok": true,
-      "count": 908
+      "count": 917
     },
     {
       "name": "BNY",
@@ -69,12 +69,12 @@
     {
       "name": "American Express",
       "ok": true,
-      "count": 388
+      "count": 367
     },
     {
       "name": "Capital One",
       "ok": true,
-      "count": 320
+      "count": 327
     },
     {
       "name": "Northern Trust",
