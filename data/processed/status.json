@@ -1,15 +1,15 @@
 {
-  "run_utc": "2026-12-25T13:13:39.504750+00:00",
-  "latest_run_date": "2026-12-25",
+  "run_utc": "2026-12-26T12:36:05.289747+00:00",
+  "latest_run_date": "2026-12-26",
   "earliest_raw_date": "2026-11-21",
-  "successful_run_days": 33,
-  "open_postings": 1118,
-  "open_us_postings": 2937,
-  "open_all_postings": 5081,
-  "new_today": 28,
-  "removed_today": 31,
-  "new_all_today": 124,
-  "removed_all_today": 223,
+  "successful_run_days": 34,
+  "open_postings": 1126,
+  "open_us_postings": 2931,
+  "open_all_postings": 5066,
+  "new_today": 1,
+  "removed_today": 7,
+  "new_all_today": 5,
+  "removed_all_today": 67,
   "first_run_postings": 5267,
   "sources": [
     {
@@ -20,7 +20,7 @@
       "ok": true,
       "item_count": 200,
       "error": "",
-      "fetched_at_utc": "2026-12-25T13:08:45.482146+00:00",
+      "fetched_at_utc": "2026-12-26T12:31:17.271343+00:00",
       "salary_enriched": 0
     },
     {
@@ -31,7 +31,7 @@
       "ok": false,
       "item_count": 0,
       "error": "URLError: <urlopen error timed out>",
-      "fetched_at_utc": "2026-12-25T13:08:45.482146+00:00"
+      "fetched_at_utc": "2026-12-26T12:31:17.271343+00:00"
     },
     {
       "id": "jpmorgan-chase",
@@ -41,7 +41,7 @@
       "ok": false,
       "item_count": 0,
       "error": "HTTPError: HTTP Error 302: Moved Temporarily",
-      "fetched_at_utc": "2026-12-25T13:08:45.482146+00:00"
+      "fetched_at_utc": "2026-12-26T12:31:17.271343+00:00"
     },
     {
       "id": "bank-of-america",
@@ -51,7 +51,7 @@
       "ok": false,
       "item_count": 0,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "fetched_at_utc": "2026-12-25T13:08:45.482146+00:00"
+      "fetched_at_utc": "2026-12-26T12:31:17.271343+00:00"
     },
     {
       "id": "citi",
@@ -61,7 +61,7 @@
       "ok": true,
       "item_count": 100,
       "error": "",
-      "fetched_at_utc": "2026-12-25T13:08:45.482146+00:00",
+      "fetched_at_utc": "2026-12-26T12:31:17.271343+00:00",
       "salary_enriched": 0
     },
     {
@@ -72,7 +72,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-25T13:08:45.482146+00:00",
+      "fetched_at_utc": "2026-12-26T12:31:17.271343+00:00",
       "salary_enriched": 0
     },
     {
@@ -83,7 +83,7 @@
       "ok": true,
       "item_count": 143,
       "error": "",
-      "fetched_at_utc": "2026-12-25T13:08:45.482146+00:00",
+      "fetched_at_utc": "2026-12-26T12:31:17.271343+00:00",
       "salary_enriched": 0
     },
     {
@@ -94,7 +94,7 @@
       "ok": true,
       "item_count": 100,
       "error": "",
-      "fetched_at_utc": "2026-12-25T13:08:45.482146+00:00",
+      "fetched_at_utc": "2026-12-26T12:31:17.271343+00:00",
       "salary_enriched": 0
     },
     {
@@ -105,7 +105,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-25T13:08:45.482146+00:00",
+      "fetched_at_utc": "2026-12-26T12:31:17.271343+00:00",
       "salary_enriched": 0
     },
     {
@@ -116,7 +116,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-25T13:08:45.482146+00:00",
+      "fetched_at_utc": "2026-12-26T12:31:17.271343+00:00",
       "salary_enriched": 0
     },
     {
@@ -125,9 +125,9 @@
       "ats": "Phenom",
       "endpoint": "https://careers.statestreet.com/widgets",
       "ok": true,
-      "item_count": 908,
+      "item_count": 902,
       "error": "",
-      "fetched_at_utc": "2026-12-25T13:08:45.482146+00:00",
+      "fetched_at_utc": "2026-12-26T12:31:17.271343+00:00",
       "salary_enriched": 0
     },
     {
@@ -138,7 +138,7 @@
       "ok": true,
       "item_count": 400,
       "error": "",
-      "fetched_at_utc": "2026-12-25T13:08:45.482146+00:00",
+      "fetched_at_utc": "2026-12-26T12:31:17.271343+00:00",
       "salary_enriched": 0
     },
     {
@@ -147,9 +147,9 @@
       "ats": "Oracle",
       "endpoint": "https://egug.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
       "ok": true,
-      "item_count": 321,
+      "item_count": 306,
       "error": "",
-      "fetched_at_utc": "2026-12-25T13:08:45.482146+00:00",
+      "fetched_at_utc": "2026-12-26T12:31:17.271343+00:00",
       "salary_enriched": 0
     },
     {
@@ -160,7 +160,7 @@
       "ok": true,
       "item_count": 326,
       "error": "",
-      "fetched_at_utc": "2026-12-25T13:08:45.482146+00:00",
+      "fetched_at_utc": "2026-12-26T12:31:17.271343+00:00",
       "salary_enriched": 0
     },
     {
@@ -171,7 +171,7 @@
       "ok": false,
       "item_count": 0,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "fetched_at_utc": "2026-12-25T13:08:45.482146+00:00"
+      "fetched_at_utc": "2026-12-26T12:31:17.271343+00:00"
     }
   ]
 }

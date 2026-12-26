@@ -1,353 +1,78 @@
-# Job changes for 2026-12-25
+# Job changes for 2026-12-26
 
 ## New postings
 
-- [Senior AI Engineer I](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017841) — American Express · Phoenix, AZ, United States
-- [AI Engineer II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017842) — American Express · Phoenix, AZ, United States
-- [Senior Manager-Risk Management](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018366) — American Express · Phoenix, AZ, United States
-- [Sr Manager-Risk Management](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018441) — American Express · Charlotte, NC, United States
-- [Director - Risk Management](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018447) — American Express · Charlotte, NC, United States
-- [Analyst-Data Governance & Management](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018537) — American Express · India
-- [Ops Sup Sr Analyst - C12 - CHENNAI](https://citi.eightfold.ai/careers/job/859036683552) — Citi · CHENNAI, Tamil Nādu, India
-- [Site Reliability Engineer Database Platforms](https://citi.eightfold.ai/careers/job/859037086555) — Citi · Chennai, Tamil Nādu, India
-- [India Apprenticeship Program - Commercial Banking](https://citi.eightfold.ai/careers/job/859037864971) — Citi · MUMBAI, Mahārāshtra, India
-- [Lead Data Platform Engineer](https://citi.eightfold.ai/careers/job/859038104842) — Citi · IRVING, Texas, United States of America, JACKSONVILLE, Florida, United States of America, TAMPA, Florida, United States of America
-- [Banamex Ejecutivo de Cta PYME en Distrito GDL Centro](https://citi.eightfold.ai/careers/job/859038233211) — Citi · GUADALAJARA, Jalisco, Mexico
-- [Senior Lead, Data Architecture & Platform Engineering – Vice President](https://citi.eightfold.ai/careers/job/859038281865) — Citi · PUNE, Mahārāshtra, India
-- [VP Senior Banker - Corporate Banking](https://citi.eightfold.ai/careers/job/859038911567) — Citi · GUATEMALA CITY, Guatemala, Guatemala
-- [Universal Banker Part-Time (20 Hours) - Madison/79th Branch](https://citi.eightfold.ai/careers/job/859039019607) — Citi · NEW YORK, New York, United States of America
-- [Application Development Intermediate Programmer Analyst_ Linux/ Unix, Spark, AWS](https://citi.eightfold.ai/careers/job/859039177068) — Citi · CHENNAI, Tamil Nādu, India, Chennai, Tamil Nadu, India
-- [Corporate Banking Analyst - C11 - DUBAI](https://citi.eightfold.ai/careers/job/859039278091) — Citi · DUBAI, Dubai, United Arab Emirates
-- [Part Time Universal Banker (20 Hours), Mill Valley Tiburon Branch](https://citi.eightfold.ai/careers/job/859039290835) — Citi · MILL VALLEY, California, United States of America
-- [Data Engineer](https://citi.eightfold.ai/careers/job/859039297356) — Citi · CHENNAI, Tamil Nādu, India
-- [Java Microservices Development Lead](https://citi.eightfold.ai/careers/job/859039346893) — Citi · JERSEY CITY, New Jersey, United States of America, TAMPA, Florida, United States of America
-- [Senior Java Microservices Engineer - (Payments)](https://citi.eightfold.ai/careers/job/859039346894) — Citi · JERSEY CITY, New Jersey, United States of America, TAMPA, Florida, United States of America
-- [Marketing Audience Management Lead Analyst](https://citi.eightfold.ai/careers/job/859039367551) — Citi · Charlotte, North Carolina, United States of America, IRVING, Texas, United States of America, JACKSONVILLE, Florida, United States of America
-- [金利・債券 ミドルオフィス アナリスト / Fixed Income Middle Office Analyst](https://citi.eightfold.ai/careers/job/859039421341) — Citi · CHIYODA-KU, Tokyo, Japan
-- [Wealth Marketing Operations Lead](https://citi.eightfold.ai/careers/job/859039426421) — Citi · NEW YORK, New York, United States of America
-- [Java Full stack Developer](https://citi.eightfold.ai/careers/job/859039458305) — Citi · Chennai, Tamil Nādu, India
-- [BANAMEX IT Project Intmd Analyst - C11 - CIUDAD DE MEXICO](https://citi.eightfold.ai/careers/job/859039487723) — Citi · CIUDAD DE MEXICO, Mexico
-- [Securities & Derivatives Intmd Analyst - C11 - MUMBAI](https://citi.eightfold.ai/careers/job/859039489836) — Citi · MUMBAI, Mahārāshtra, India
-- [Banamex - Sales Performance & Business Intelligence Manager CIB](https://citi.eightfold.ai/careers/job/859039537901) — Citi · CIUDAD DE MEXICO, Distrito Federal, Mexico
-- [Facilitator Senior / AVP](https://citi.eightfold.ai/careers/job/859039574945) — Citi · FORT LAUDERDALE, Florida, United States of America
-- [Citi Community Capital - Client Onboarding Specialist](https://citi.eightfold.ai/careers/job/859039588744) — Citi · TAMPA, Florida, United States of America
-- [Securities & Derivatives Sr Manager - C13 - PUNE](https://citi.eightfold.ai/careers/job/859039604786) — Citi · PUNE, Mahārāshtra, India
-- [Citi Security Investigative Services - Lead Security Officer](https://citi.eightfold.ai/careers/job/859039740317) — Citi · NEW CASTLE, Delaware, United States of America
-- [Head Universal Banker - Southern Branch](https://citi.eightfold.ai/careers/job/859039744384) — Citi · BRONX, New York, United States of America
-- [Operations Core Project Lead Analyst](https://citi.eightfold.ai/careers/job/859039745105) — Citi · IRVING, Texas, United States of America, NEW CASTLE, Delaware, United States of America, TAMPA, Florida, United States of America
-- [Java Lead Engineer - Vice President](https://citi.eightfold.ai/careers/job/859039769835) — Citi · JERSEY CITY, New Jersey, United States of America
-- [Senior Analyst, Project Management & Operations- Assistant Vice President](https://citi.eightfold.ai/careers/job/859039787004) — Citi · NEW CASTLE, Delaware, United States of America, TAMPA, Florida, United States of America
-- [Infrastructure Technology Senior Lead Analyst](https://citi.eightfold.ai/careers/job/859039807850) — Citi · HEREDIA, Costa Rica
-- [Infrastructure Technology Senior Lead Analyst](https://citi.eightfold.ai/careers/job/859039811356) — Citi · CIUDAD DE MEXICO, Distrito Federal, Mexico
-- [Banamex SC  Asesor de Tarjetas de Crédito HD CELAYA](https://citi.eightfold.ai/careers/job/859039811942) — Citi · CELAYA, Guanajuato, Mexico
-- [Reference Data Services Analyst](https://citi.eightfold.ai/careers/job/859039816169) — Citi · BUENOS AIRES, Argentina
-- [Banamex Asistente Ejecutivo(a) Senior | Consejo de Administración](https://citi.eightfold.ai/careers/job/859039816492) — Citi · CIUDAD DE MEXICO, Distrito Federal, Mexico
-- [BANAMEX Analista de Validación y Actualización de Clientes KYC](https://citi.eightfold.ai/careers/job/859039834959) — Citi · CIUDAD DE MEXICO, Mexico
-- [Banamex Norte Cajero Volante Distrito Monterrey Oriente Sucursales Guadalupe-Apodaca](https://citi.eightfold.ai/careers/job/859039839241) — Citi · APODACA, Nuevo León, Mexico
-- [Private Wealth Management Client Service Associate](https://morganstanley.eightfold.ai/careers/job/549802100064) — Morgan Stanley · Atlanta, Georgia, United States of America
-- [Client Service Associate](https://morganstanley.eightfold.ai/careers/job/549802141224) — Morgan Stanley · Easton, Maryland, United States of America
-- [Registered Client Service Associate](https://morganstanley.eightfold.ai/careers/job/549802167191) — Morgan Stanley · Newport Beach, California, United States of America
-- [Business Development Associate](https://morganstanley.eightfold.ai/careers/job/549802193004) — Morgan Stanley · Palo Alto, California, United States of America
-- [Regional Client Experience Associate](https://pnc.wd5.myworkdayjobs.com/External/job/OH---Wooster/Regional-Client-Experience-Associate_R242790-2/apply) — PNC · Wooster, Ohio, United States of America
-- [Regional Client Experience Associate](https://pnc.wd5.myworkdayjobs.com/External/job/DE---Lewes/Regional-Client-Experience-Associate_R242912-1/apply) — PNC · Lewes, Delaware, United States of America
-- [Lead Teller](https://pnc.wd5.myworkdayjobs.com/External/job/NC---Murfreesboro/Lead-Teller_R243704-2/apply) — PNC · Murfreesboro, North Carolina, United States of America
-- [Senior Personal Banker](https://pnc.wd5.myworkdayjobs.com/External/job/OH---Columbus-43228/Senior-Personal-Banker_R244329-2/apply) — PNC · Columbus, Ohio, United States of America
-- [Account Manager I](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Account-Manager-I_R244470-1/apply) — PNC · Pittsburgh, Pennsylvania, United States of America
-- [Teller](https://pnc.wd5.myworkdayjobs.com/External/job/TX---Houston-77079/Teller_R244794-1/apply) — PNC · Houston, Texas, United States of America
-- [Personal Banker](https://pnc.wd5.myworkdayjobs.com/External/job/TX---Kingwood/Personal-Banker_R244828-1/apply) — PNC · Kingwood, Texas, United States of America
-- [M01207 - Branch Banker](https://pnc.wd5.myworkdayjobs.com/External/job/MD---Denton/M01207---Branch-Banker_R244840-1/apply) — PNC · Denton, Maryland, United States of America
-- [Sales Leader - Mid Illinois](https://pnc.wd5.myworkdayjobs.com/External/job/IL---Collinsville/Sales-Leader---Mid-Illinois_R244842-1/apply) — PNC · Collinsville, Illinois, United States of America
-- [Branch Manager](https://pnc.wd5.myworkdayjobs.com/External/job/WI---Lake-Geneva/Branch-Manager_R244875-1/apply) — PNC · Lake Geneva, Wisconsin, United States of America
-- [Personal Banker](https://pnc.wd5.myworkdayjobs.com/External/job/IL---Loves-Park/Personal-Banker_R244879-2/apply) — PNC · Loves Park, Illinois, United States of America
-- [Personal Banker](https://pnc.wd5.myworkdayjobs.com/External/job/IL---Mt-Prospect/Personal-Banker_R244882-2/apply) — PNC · Mt. Prospect, Illinois, United States of America
-- [Enterprise Testing Spec](https://pnc.wd5.myworkdayjobs.com/External/job/OH---Miamisburg-45342/Enterprise-Testing-Spec_R244899-1/apply) — PNC · Miamisburg, Ohio, United States of America
-- [Relationship Manager I - Business Banking](https://pnc.wd5.myworkdayjobs.com/External/job/VA---Centreville/Relationship-Manager-I---Business-Banking_R244913-1/apply) — PNC · Centreville, Virginia, United States of America
-- [Teller - McLean](https://pnc.wd5.myworkdayjobs.com/External/job/VA---McLean/Teller---McLean_R244926-2/apply) — PNC · McLean, Virginia, United States of America
-- [Sales Assistant - PNC Wealth Management](https://pnc.wd5.myworkdayjobs.com/External/job/OH---Cleveland-44114/Sales-Assistant---PNC-Wealth-Management_R245047-1/apply) — PNC · Cleveland, Ohio, United States of America
-- [Multinational Sr Relationship Manager - C&IB](https://pnc.wd5.myworkdayjobs.com/External/job/Charlotte-Piedmont-Center-NC037/Multinational-Sr-Relationship-Manager---C-IB_R245087-1/apply) — PNC · Charlotte, North Carolina, United States of America
-- [State Street Alpha Transaction Management Implementation Lead, Vice President](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/State-Street-Alpha-Transaction-Management-Implementation-Lead--Vice-President_R-795734-1/apply) — State Street · Quincy, Massachusetts, United States of America
-- [Core Operations, Officer](https://statestreet.wd1.myworkdayjobs.com/Global/job/HINJEWADI-PUNE/Core-Operations--Officer_R-799009-1/apply) — State Street · Pune, Mahārāshtra, India
-- [Middle Office - Manager](https://statestreet.wd1.myworkdayjobs.com/Global/job/Mumbai-India/Middle-Office---Manager_R-801525/apply) — State Street · Mumbai, Mahārāshtra, India
-- [Operations Portfolio Management, SrAssc](https://statestreet.wd1.myworkdayjobs.com/Global/job/Hangzhou-China/Operations-Portfolio-Management--SrAssc_R-802632-2/apply) — State Street · Hangzhou, Zhejiang, China
-- [Data Operations - Manager](https://statestreet.wd1.myworkdayjobs.com/Global/job/HINJEWADI-PUNE/Data-Operations---Manager_R-802636/apply) — State Street · Pune, Mahārāshtra, India
-- [Data Operations - Senior Associate](https://statestreet.wd1.myworkdayjobs.com/Global/job/HINJEWADI-PUNE/Data-Operations---Senior-Associate_R-802637/apply) — State Street · Pune, Mahārāshtra, India
-- [Data Operations - Manager](https://statestreet.wd1.myworkdayjobs.com/Global/job/HINJEWADI-PUNE/Data-Operations---Manager_R-802638/apply) — State Street · Pune, Mahārāshtra, India
-- [Data Operations - Manager](https://statestreet.wd1.myworkdayjobs.com/Global/job/HINJEWADI-PUNE/Data-Operations---Manager_R-802639-1/apply) — State Street · Pune, Mahārāshtra, India
-- [Private Equity, Fund Accounting & Administration, Officer](https://statestreet.wd1.myworkdayjobs.com/Global/job/Sacramento-California/Private-Equity--Fund-Accounting---Administration--Officer_R-802644/apply) — State Street · Sacramento, California, United States of America
-- [Alpha Portfolio Readiness, SrAssc](https://statestreet.wd1.myworkdayjobs.com/Global/job/Hangzhou-China/Alpha-Portfolio-Readiness--SrAssc_R-802645/apply) — State Street · Hangzhou, Zhejiang, China
-- [Alpha Operations Portfolio Management, Assc1](https://statestreet.wd1.myworkdayjobs.com/Global/job/Hangzhou-China/Alpha-Operations-Portfolio-Management--Assc1_R-802646/apply) — State Street · Hangzhou, Zhejiang, China
-- [Alternative Investments Associate](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Edison-NJ/Alternative-Investments-Associate_2026-0038947/apply) — U.S. Bank · Edison, NJ, United States
-- [Branch Manager 3 - Shaker Square Office](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Cleveland-OH/Branch-Manager-3---Shaker-Square-Office_2026-0038957-1/apply) — U.S. Bank · Cleveland, OH, United States
-- [BCS Healthcare Business Card Consultant - Midwest](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Remote-MN/BCS-Healthcare-Business-Card-Consultant---Midwest_2026-0039289/apply) — U.S. Bank · Remote, MN, United States
-- [Mortgage Loan Originator](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Remote-CA/Mortgage-Loan-Originator_2026-0039319/apply) — U.S. Bank · Remote, CA, United States
-- [Relationship Banker 1 - Bishop, CA](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Bishop-CA/Relationship-Banker-1---Bishop--CA_2026-0039392/apply) — U.S. Bank · Bishop, CA, United States
-- [Teller Country Club](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/MIAMI-GARDENS-FL/Teller-Country-Club_R-585948-1) — Wells Fargo · MIAMI GARDENS, FL
-- [Lead Specialty Software Engineer](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CITY-OF-LONDON/Lead-Specialty-Software-Engineer_R-592315) — Wells Fargo · CITY OF LONDON,
-- [Roving Personal Banker Fort Myers District](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/FORT-MYERS-FL/Roving-Personal-Banker-Fort-Myers-District_R-593213) — Wells Fargo · FORT MYERS, FL
-- [Personal Banker Southdale](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/WEST-PALM-BEACH-FL/Personal-Banker-Southdale_R-593855) — Wells Fargo · WEST PALM BEACH, FL
-- [Personal Banker Bilingual Johnson Creek](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/PORTLAND-OR/Personal-Banker-Bilingual-Johnson-Creek_R-593881) — Wells Fargo · PORTLAND, OR
-- [Senior Premier Banker Meadowood Reno](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/RENO-NV/Senior-Premier-Banker-Meadowood-Reno_R-593882) — Wells Fargo · RENO, NV
-- [Personal Banker Asheville North](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/ASHEVILLE-NC/Personal-Banker-Asheville-North_R-593913) — Wells Fargo · ASHEVILLE, NC
-- [Personal Banker South Lake Tahoe](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SOUTH-LAKE-TAHOE-CA/Personal-Banker-South-Lake-Tahoe_R-593947) — Wells Fargo · SOUTH LAKE TAHOE, CA
-- [Commercial Loan Closing Specialist - Board & Fund](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHANDLER-AZ/Commercial-Loan-Closing-Specialist---Board---Fund_R-594028) — Wells Fargo · CHANDLER, AZ
-- [Lead Specialty Software Engineer – Macro Pricing Technology](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CITY-OF-LONDON/Lead-Specialty-Software-Engineer---Macro-Pricing-Technology_R-594032-1) — Wells Fargo · CITY OF LONDON,
-- [Registered Client Associate](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/ATLANTA-GA/Registered-Client-Associate_R-594120) — Wells Fargo · ATLANTA, GA
-- [Associate Bank Financial Advisor](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/STERLING-VA/Associate-Bank-Financial-Advisor_R-594246-1) — Wells Fargo · STERLING, VA
-- [Business Banker (LO)](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/PASO-ROBLES-CA/Business-Banker--LO-_R-594260) — Wells Fargo · PASO ROBLES, CA
-- [Principal Engineer-Consumer Technology](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/Principal-Engineer-Consumer-Technology_R-594360) — Wells Fargo · CHARLOTTE, NC
-- [Teller Part Time Lexington Branch](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/LEXINGTON-VA/Teller-Part-Time-Lexington-Branch_R-594380) — Wells Fargo · LEXINGTON, VA
-- [Teller Part Time Peachtree Corners Branch](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NORCROSS-GA/Teller-Part-Time-Peachtree-Corners-Branch_R-594479) — Wells Fargo · NORCROSS, GA
-- [Principal Engneer](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CITY-OF-LONDON/Principal-Engneer_R-594482) — Wells Fargo · CITY OF LONDON,
-- [Principal Engineer](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/Principal-Engineer_R-594484) — Wells Fargo · NEW YORK, NY
-- [Personal Banker Beltline & Marsh](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/ADDISON-TX/Personal-Banker-Beltline---Marsh_R-594498) — Wells Fargo · ADDISON, TX
-- [Branch Operations Coordinator Marshall Main](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/MARSHALL-MN/Branch-Operations-Coordinator-Marshall-Main_R-594511) — Wells Fargo · MARSHALL, MN
-- [Teller Part Time North Platte Main](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NORTH-PLATTE-NE/Teller-Part-Time-North-Platte-Main_R-594514) — Wells Fargo · NORTH PLATTE, NE
-- [Branch Operations Coordinator East Park](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/LINCOLN-NE/Branch-Operations-Coordinator-East-Park_R-594571) — Wells Fargo · LINCOLN, NE
-- [Associate Bank Financial Advisor](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CORAL-SPRINGS-FL/Associate-Bank-Financial-Advisor_R-594603-1) — Wells Fargo · CORAL SPRINGS, FL
-- [Teller Colorado Springs South](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/COLORADO-SPRINGS-CO/Teller-Colorado-Springs-South_R-594626) — Wells Fargo · COLORADO SPRINGS, CO
-- [Teller 72nd and Giles](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/OMAHA-NE/Teller-72nd-and-Giles_R-594627) — Wells Fargo · OMAHA, NE
-- [Teller Part Time Geneva Orem](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/OREM-UT/Teller-Part-Time-Geneva-Orem_R-594636) — Wells Fargo · OREM, UT
-- [Teller Part Time Capitola California](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CAPITOLA-CA/Teller-Part-Time-Capitola-California_R-594661) — Wells Fargo · CAPITOLA, CA
-- [Personal Banker CHEYENNE WY](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHEYENNE-WY/Personal-Banker-CHEYENNE-WY_R-594685) — Wells Fargo · CHEYENNE, WY
-- [Personal Banker Cascadia District](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/MILL-CREEK-WA/Personal-Banker-Cascadia-District_R-594698) — Wells Fargo · 8 Locations
-- [Personal Banker 67th Ave & Bell](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/GLENDALE-AZ/Personal-Banker-67th-Ave---Bell_R-594701-1) — Wells Fargo · GLENDALE, AZ
-- [Relationship Banker Jacksonville Beach](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/JACKSONVILLE-BEACH-FL/Relationship-Banker-Jacksonville-Beach_R-594718) — Wells Fargo · JACKSONVILLE BEACH, FL
-- [Personal Banker South Vegas Valley](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/HENDERSON-NV/Personal-Banker-South-Vegas-Valley_R-594737) — Wells Fargo · 2 Locations
-- [Branch Manager West Central Minnesota](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/ALEXANDRIA-MN/Branch-Manager-West-Central-Minnesota_R-594738-1) — Wells Fargo · 3 Locations
-- [Principal Engineer – Capital Markets Technology](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CITY-OF-LONDON/Principal-Engineer---Capital-Markets-Technology_R-594740) — Wells Fargo · CITY OF LONDON,
-- [Lead Java Software Engineer](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CITY-OF-LONDON/Lead-Java-Software-Engineer_R-594742) — Wells Fargo · CITY OF LONDON,
-- [Principal Engineer-Trade Management Platforms](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CITY-OF-LONDON/Principal-Engineer-Trade-Management-Platforms_R-594746) — Wells Fargo · CITY OF LONDON,
-- [Lead Java Software Engineer- Trade Management Platform](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CITY-OF-LONDON/Lead-Java-Software-Engineer--Trade-Management-Platform_R-594747) — Wells Fargo · CITY OF LONDON,
-- [Personal Banker Pharr North Jackson TX](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/PHARR-TX/Personal-Banker-Pharr-North-Jackson-TX_R-594749) — Wells Fargo · PHARR, TX
-- [Branch Manager Grand Island/Hastings Area](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/GRAND-ISLAND-NE/Branch-Manager-Grand-Island-Hastings-Area_R-594753) — Wells Fargo · 2 Locations
-- [Principal Engineer – Macro Pricing Technology](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CITY-OF-LONDON/Principal-Engineer---Macro-Pricing-Technology_R-594755) — Wells Fargo · CITY OF LONDON,
-- [Roving Personal Banker South San Diego](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/BONITA-CA/Roving-Personal-Banker-South-San-Diego_R-594771) — Wells Fargo · 6 Locations
-- [Branch Manager Metro East Twin Cities MN](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/RICHFIELD-MN/Branch-Manager-Metro-East-Twin-Cities-MN_R-594783) — Wells Fargo · 8 Locations
-- [Senior Branch Premier Metro East Twin Cities, MN](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/RICHFIELD-MN/Senior-Branch-Premier-Metro-East-Twin-Cities--MN_R-594787) — Wells Fargo · 8 Locations
-- [Senior Premier Banker Ocotillo](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHANDLER-AZ/Senior-Premier-Banker-Ocotillo_R-594792) — Wells Fargo · CHANDLER, AZ
-- [Personal Banker Loomis](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/LOOMIS-CA/Personal-Banker-Loomis_R-594793) — Wells Fargo · LOOMIS, CA
+- [In-Business Risk 1lod Sr. Lead](https://citi.eightfold.ai/careers/job/859038183458) — Citi · TAMPA, Florida, United States of America
+- [Senior Architectural and Engineering Lead](https://citi.eightfold.ai/careers/job/859038484005) — Citi · JERSEY CITY, New Jersey, United States of America
+- [Application Support Engineer](https://citi.eightfold.ai/careers/job/859039399087) — Citi · PUNE, Mahārāshtra, India
+- [AI Developer/ AI Engineer](https://citi.eightfold.ai/careers/job/859039541172) — Citi · IRVING, Texas, United States of America
+- [Relationship Banker I - Lynden, WA](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Lynden-WA/Relationship-Banker-I---Lynden--WA_2026-0039229/apply) — U.S. Bank · Lynden, WA, United States
 ## Removed postings
 
-- [Senior Agentic AI Engineer II - Global Infrastructure](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013784) — American Express · New York, NY, United States
-- [Analyst - KYC Analytics](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014025) — American Express · Gurugram, HR, India
-- [Analyst-Compliance](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014139) — American Express · Charlotte, NC, United States
-- [Customer Experience Concierge Centurion Lounge - MIA](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014968) — American Express · Miami, FL, United States
-- [Apprentice](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015439) — American Express · Gurugram, HR, India
-- [TM Credit & Collect-T2-II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016020) — American Express · Gurugram, HR, India
-- [Analyst-Compliance](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016102) — American Express · Gurugram, HR, India
-- [Senior Auditor](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016114) — American Express · Gurugram, HR, India
-- [Director - KYC Operations (Americas)](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016698) — American Express · New York, NY, United States
-- [Manager - IT Audit, Data Governance](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016880) — American Express · New York, NY, United States
-- [Analyst-Risk Management](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016900) — American Express · Gurugram, HR, India
-- [Senior Analyst - Ad Operations](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016961) — American Express · New York, NY, United States
-- [Agente de Atención al Cliente Part-Time](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016962) — American Express · CDMX, Mexico
-- [Cyber Risk Manager - Data SME (2nd Line)](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017089) — American Express · New York, NY, United States
-- [Dir-Software Engineering](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017109) — American Express · Bengaluru, KA, India
-- [Customer Service Analyst T2-II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017150) — American Express · Gurugram, HR, India
-- [Associate Counsel (Employment Law)](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017305) — American Express · Gurugram, HR, India
-- [Customer Experience Concierge - Centurion Lounge - ATL](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017401) — American Express · Atlanta, GA, United States
-- [Campus - Internship Programme - Payback CRM Analyst Intern - 2027 (Rome)](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017408) — American Express · Roma, RM, Italy
-- [Senior Manager - Strategic Planning, MerchantForce Enablement](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017449) — American Express · New York, NY, United States
-- [Analyst-Compliance; Workforce Strategy](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017527) — American Express · Phoenix, AZ, United States
-- [Platinum Travel Consultant - Travel & Concierge Experience - Sunrise, FL](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017536) — American Express · Sunrise, FL, United States
-- [Training Manager - Learning & Development, New Hire & Leader](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017563) — American Express · Sunrise, FL, United States
-- [Manager - Pricing](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017567) — American Express · New York, NY, United States
-- [Manager, Global Sanctions – Technology & Control Oversight](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017608) — American Express · Phoenix, AZ, United States
-- [Analyst, Global Sanctions – Technology & Control Support](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017609) — American Express · Phoenix, AZ, United States
-- [Sr Manager - Data Governance & Management](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017636) — American Express · Phoenix, AZ, United States
-- [Manager Compliance– GFCC Regulatory Engagement](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017672) — American Express · Phoenix, AZ, United States
-- [Analyst-Compliance](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017675) — American Express · Phoenix, AZ, United States
-- [Apprentice](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017702) — American Express · Gurugram, HR, India
-- [Analyst-Compliance](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017722) — American Express · Charlotte, NC, United States
-- [Acquisitions Capabilities Manager](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017728) — American Express · CDMX, Mexico
-- [Senior Associate-Digital Product Management](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017741) — American Express · Phoenix, AZ, United States
-- [Analyst-Risk Management](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017786) — American Express · Bengaluru, KA, India
-- [Applied AI Product Sr. Manager](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017822) — American Express · New York, NY, United States
-- [Applied AI Product Manager](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017824) — American Express · New York, NY, United States
-- [Director- Data & Experimentation](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017846) — American Express · New York, NY, United States
-- [AML Investigations Analyst](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017854) — American Express · Taipei City, Taiwan
-- [Senior Manager -Tech Ops Engineering](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017861) — American Express · Bengaluru, KA, India
-- [Operations Support](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017865) — American Express · Gurugram, HR, India
-- [Director-Risk Management](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017915) — American Express · Gurugram, HR, India
-- [Sr Software Engineer II, Global Commercial Services](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017944) — American Express · New York, NY, United States
-- [Senior Analyst- International Investment Optimization and Measurement Analytics](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017952) — American Express · Gurugram, HR, India
-- [Analyst-Data Analytics](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017962) — American Express · Gurugram, HR, India
-- [Analyst - Control Management](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018059) — American Express · Gurugram, HR, India
-- [Acquisition Capbilities Associate](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018072) — American Express · CDMX, Mexico
-- [Operations Support](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018142) — American Express · Gurugram, HR, India
-- [Senior Manager-Audit - Third-Party](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018150) — American Express · New York, NY, United States
-- [Senior Software Engineer I](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018214) — American Express · Bengaluru, KA, India
-- [Apprentice](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018218) — American Express · Gurugram, HR, India
-- [Operations Support](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018276) — American Express · Gurugram, HR, India
-- [Agentic AI Engineer III - Enterprise AI Platforms](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018293) — American Express · Sunrise, FL, United States
-- [Data Engineer I](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018335) — American Express · Chennai, TN, India
-- [Associate, Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84367) — BNY · Jersey City, NJ, United States
-- [Senior Business Manager, Retail Bank Product Strategy](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Business-Manager--Retail-Bank-Product-Strategy_R1006811-1) — Capital One · 4 Locations
-- [Senior Business Analyst, Retail Bank Enterprise Payments](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Business-Analyst--Retail-Bank-Enterprise-Payments_R1007729-1) — Capital One · 2 Locations
-- [Product Owner | Portal Banamex.com](https://citi.eightfold.ai/careers/job/859038021782) — Citi · CIUDAD DE MEXICO, Distrito Federal, Mexico
-- [Assistant Vice President, Securities & Derivatives Senior Analyst – Custody Operations](https://citi.eightfold.ai/careers/job/859038270926) — Citi · TAIPEI, Taipei City, Taiwan
-- [Engineering and Delivery Lead](https://citi.eightfold.ai/careers/job/859038484008) — Citi · MISSISSAUGA, Ontario, Canada
-- [Technology - Application Development, Placement Analyst, Belfast 2027](https://citi.eightfold.ai/careers/job/859038548531) — Citi · BELFAST, United Kingdom
-- [Equities & Multi Asset Group Structuring Business Manager, Vice President](https://citi.eightfold.ai/careers/job/859038690461) — Citi · BELFAST, United Kingdom, Northern Ireland, UK
-- [Agency MBS Strategist, Vice President](https://citi.eightfold.ai/careers/job/859038717238) — Citi · NEW YORK, New York, United States of America
-- [Banamex Ejecutivo Pyme JR Aeropuerto](https://citi.eightfold.ai/careers/job/859038721857) — Citi · CIUDAD DE MEXICO, Distrito Federal, Mexico
-- [Part-Time Universal Banker (20 Hours), Palm Beach Gardens Branch](https://citi.eightfold.ai/careers/job/859038739467) — Citi · PALM BEACH GARDENS, Florida, United States of America
-- [Inbound Customer Service Representative - Contact Center](https://citi.eightfold.ai/careers/job/859038858603) — Citi · KOWLOON, Hong Kong
-- [AI Senior Auditor I](https://citi.eightfold.ai/careers/job/859039084680) — Citi · MISSISSAUGA, Ontario, Canada
-- [AI Audit Manager I](https://citi.eightfold.ai/careers/job/859039085544) — Citi · MISSISSAUGA, Ontario, Canada
-- [Banamex Citigold Relationship Banker - CHIHUAHUA](https://citi.eightfold.ai/careers/job/859039280322) — Citi · CHIHUAHUA, Chihuahua, Mexico
-- [Software Engineering Lead - Core Java and Equities Tech (Vice President)](https://citi.eightfold.ai/careers/job/859039324838) — Citi · Sydney, New South Wales, Australia
-- [Senior Software Engineer (Equities Market Making) - Vice President](https://citi.eightfold.ai/careers/job/859039324840) — Citi · SINGAPORE, Singapore
-- [Application Support Engineer](https://citi.eightfold.ai/careers/job/859039399105) — Citi · PUNE, Mahārāshtra, India
-- [Vice President (C13) – Olympus Data Modelling Lead](https://citi.eightfold.ai/careers/job/859039420663) — Citi · PUNE, Mahārāshtra, India
-- [Senior Java Software Engineer](https://citi.eightfold.ai/careers/job/859039429877) — Citi · MISSISSAUGA, Ontario, Canada
-- [Lead Java Developer- Vice President](https://citi.eightfold.ai/careers/job/859039446182) — Citi · PUNE, Mahārāshtra, India
-- [Fullstack Java Developer- Vice President](https://citi.eightfold.ai/careers/job/859039446183) — Citi · PUNE, Mahārāshtra, India
-- [Lead Java Developer- Vice President](https://citi.eightfold.ai/careers/job/859039446199) — Citi · PUNE, Mahārāshtra, India
-- [VP Affiliate Marketing](https://citi.eightfold.ai/careers/job/859039540316) — Citi · NEW YORK, New York, United States of America
-- [AI Experience Design – Client Experience & AI Enablement](https://citi.eightfold.ai/careers/job/859039559722) — Citi · DALLAS, Texas, United States of America
-- [BANAMEX - UAT Operations Infrastructure Sr Manager](https://citi.eightfold.ai/careers/job/859039611780) — Citi · CIUDAD DE MEXICO, Distrito Federal, Mexico, MONTERREY, Nuevo León, Mexico
-- [Risk Management Reporting Analyst, AVP (Hybrid)](https://citi.eightfold.ai/careers/job/859039672239) — Citi · MUMBAI, Mahārāshtra, India
-- [Credit Portfolio Officer, Vice President](https://citi.eightfold.ai/careers/job/859039678902) — Citi · SCHAUMBURG, Illinois, United States of America, WILMINGTON, Delaware, United States of America
-- [Vice President – Eligible Collateral Schedule Negotiator – Markets Operations](https://citi.eightfold.ai/careers/job/859039723526) — Citi · BELFAST, United Kingdom
-- [Securities & Derivatives Analyst](https://citi.eightfold.ai/careers/job/859039730006) — Citi · Prague, Czechia
-- [HR Solutions: Systems Business Analyst - VP](https://citi.eightfold.ai/careers/job/859039742073) — Citi · HEREDIA, Costa Rica
-- [HR Systems Business Analyst - VP](https://citi.eightfold.ai/careers/job/859039742089) — Citi · HEREDIA, Costa Rica
-- [Part-Time Universal Banker (20 Hours), Canoga Park Branch](https://citi.eightfold.ai/careers/job/859039744236) — Citi · CANOGA PARK, California, United States of America
-- [Officer, Fund Accounting Analyst 2](https://citi.eightfold.ai/careers/job/859039776401) — Citi · KUALA LUMPUR, Wilayah Persekutuan Kuala Lumpur, Malaysia
-- [Non-Financial Regulatory Reporting Sr Manager - C13 - BOGOTA](https://citi.eightfold.ai/careers/job/859039777295) — Citi · BOGOTA, Colombia
-- [BANAMEX Cajero Volante Distrito Izcalli](https://citi.eightfold.ai/careers/job/859039786715) — Citi · CUAUTITLAN IZCALLI, México, Mexico
-- [Production Reliability Engineering Lead](https://citi.eightfold.ai/careers/job/859039807855) — Citi · CIUDAD DE MEXICO, Distrito Federal, Mexico
-- [BANAMEX Analista Centro de Comando](https://citi.eightfold.ai/careers/job/859039812306) — Citi · CIUDAD DE MEXICO, Distrito Federal, Mexico
-- [BANAMEX // Distrito SLP // Banquero Integral // Suc 0178 Rioverde, SLP](https://citi.eightfold.ai/careers/job/859039812495) — Citi · RIO VERDE, San Luis Potosí, Mexico
-- [BANAMEX Analista Soporte Técnico Centro de Comando](https://citi.eightfold.ai/careers/job/859039813675) — Citi · CIUDAD DE MEXICO, Distrito Federal, Mexico
-- [BANAMEX Abogado Corporativo Jr.](https://citi.eightfold.ai/careers/job/859039816442) — Citi · CIUDAD DE MEXICO, Distrito Federal, Mexico
-- [Agentic Commerce & Digital Wallet Analytics, VP](https://citi.eightfold.ai/careers/job/859039818430) — Citi · WILMINGTON, Delaware, United States of America, SCHAUMBURG, Illinois, United States of America
-- [AVP, Wealth Relationship Manager - Calabasas](https://citi.eightfold.ai/careers/job/859039818439) — Citi · CALABASAS, California, United States of America
-- [Personal Banker SAFE Act, Bilingual English/Spanish Speaking Preferred, North Broward Area, Officer](https://citi.eightfold.ai/careers/job/859039818728) — Citi · DEERFIELD BEACH, Florida, United States of America, BOCA RATON, Florida, United States of America, COCONUT CREEK, Florida, United States of America
-- [Director of Investments](https://morganstanley.eightfold.ai/careers/job/549795260306) — Morgan Stanley · Purchase, New York, United States of America
-- [Associate Portfolio Manager - Parametric](https://morganstanley.eightfold.ai/careers/job/549799534529) — Morgan Stanley · Seattle, Washington, United States of America, Minneapolis, Minnesota, United States of America, Boston, Massachusetts, United States of America, Alpharetta, Georgia, United States of America
-- [Principal FPGA Engineer-Institutional Securities Technology](https://morganstanley.eightfold.ai/careers/job/549799580909) — Morgan Stanley · Hong Kong, Hong Kong
-- [Client Success Associate](https://morganstanley.eightfold.ai/careers/job/549799952074) — Morgan Stanley · Calgary, Alberta, Canada
-- [Americas Workforce Screening Risk & Investigations - Associate/AVP](https://morganstanley.eightfold.ai/careers/job/549801255350) — Morgan Stanley · Alpharetta, Georgia, United States of America
-- [Institutional Equity Division, Vice President, AI/ML Quant, Equity Derivatives, Mumbai](https://morganstanley.eightfold.ai/careers/job/549801605525) — Morgan Stanley · Mumbai, Maharashtra, India
-- [Data Quality Governance, US Banks, Associate, Wealth Management](https://morganstanley.eightfold.ai/careers/job/549801673620) — Morgan Stanley · Mumbai, Maharashtra, India
-- [QC Reviewer, 1L Financial Crimes Risk, Associate, Wealth Management](https://morganstanley.eightfold.ai/careers/job/549801747245) — Morgan Stanley · Mumbai, Maharashtra, India
-- [EMEA Real Estate Strategy Lead - Vice President](https://morganstanley.eightfold.ai/careers/job/549801896103) — Morgan Stanley · London, United Kingdom
-- [Fixed Income Division - Associate / Vice President, Interest Rate Strat (New York)](https://morganstanley.eightfold.ai/careers/job/549801973709) — Morgan Stanley · New York, New York, United States of America
-- [Institutional Reporting Specialist - Associate / AVP - Purchase/New York/Arizona/Utah](https://morganstanley.eightfold.ai/careers/job/549802003813) — Morgan Stanley · Purchase, New York, United States of America, New York, New York, United States of America, South Jordan, Utah, United States of America, Tempe, Arizona, United States of America
-- [Institutional Client Specialist, Associate/AVP - Purchase / New York](https://morganstanley.eightfold.ai/careers/job/549802003988) — Morgan Stanley · Purchase, New York, United States of America, New York, New York, United States of America, South Jordan, Utah, United States of America, Tempe, Arizona, United States of America
-- [2027 Active Trader Relationship Manager](https://morganstanley.eightfold.ai/careers/job/549802004989) — Morgan Stanley · Chicago, Illinois, United States of America, Alpharetta, Georgia, United States of America
-- [Registered Client Service Associate](https://morganstanley.eightfold.ai/careers/job/549802032452) — Morgan Stanley · Pasadena, California, United States of America
-- [Lockbox Processor (GOV)](https://pnc.wd5.myworkdayjobs.com/External/job/IL---Itasca/Lockbox-Processor--GOV-_R239495-2/apply) — PNC · Itasca, Illinois, United States of America
-- [Business Analytics Consultant](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh/Business-Analytics-Consultant_R239676-2/apply) — PNC · Pittsburgh, Pennsylvania, United States of America
-- [Personal Banker](https://pnc.wd5.myworkdayjobs.com/External/job/GA---Atlanta-30324/Personal-Banker_R241676-1/apply) — PNC · Atlanta, Georgia, United States of America
-- [Regional Client Experience Associate](https://pnc.wd5.myworkdayjobs.com/External/job/SC---Myrtle-Beach/Regional-Client-Experience-Associate_R242996-1/apply) — PNC · Myrtle Beach, South Carolina, United States of America
-- [Regional Client Experience Associate](https://pnc.wd5.myworkdayjobs.com/External/job/IL---Plainfield-60586/Regional-Client-Experience-Associate_R243319-2/apply) — PNC · Plainfield, Illinois, United States of America
-- [Regional Client Experience Associate](https://pnc.wd5.myworkdayjobs.com/External/job/IL---Naperville-60563/Regional-Client-Experience-Associate_R243668-1/apply) — PNC · Naperville, Illinois, United States of America
-- [Relationship Manager III - C&IB](https://pnc.wd5.myworkdayjobs.com/External/job/SC---Charleston-29403/Relationship-Manager-III---C-IB_R244246-1/apply) — PNC · Charleston, South Carolina, United States of America
-- [Teller](https://pnc.wd5.myworkdayjobs.com/External/job/NJ---Jersey-City-07305/Teller_R244251-1/apply) — PNC · Jersey City, New Jersey, United States of America
-- [Personal Banker - Kernersville](https://pnc.wd5.myworkdayjobs.com/External/job/NC---Kernersville/Personal-Banker---Kernersville_R244297-1/apply) — PNC · Kernersville, North Carolina, United States of America
-- [Personal Banker - Rockingham](https://pnc.wd5.myworkdayjobs.com/External/job/NC---Rockingham/Personal-Banker---Rockingham_R244299-2/apply) — PNC · Rockingham, North Carolina, United States of America
-- [Teller](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Mc-Kees-Rocks/Teller_R244317-1/apply) — PNC · Mc Kees Rocks, Pennsylvania, United States of America
-- [Teller](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Mc-Kees-Rocks/Teller_R244318-1/apply) — PNC · Mc Kees Rocks, Pennsylvania, United States of America
-- [Branch Manager](https://pnc.wd5.myworkdayjobs.com/External/job/IL---Elgin-60123/Branch-Manager_R244401-1/apply) — PNC · Elgin, Illinois, United States of America
-- [Branch Manager](https://pnc.wd5.myworkdayjobs.com/External/job/VA---Fairfax-22031/Branch-Manager_R244529-1/apply) — PNC · Fairfax, Virginia, United States of America
-- [Credit Risk Review Advisor Sr](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Credit-Risk-Review-Advisor-Sr_R244639-1/apply) — PNC · Pittsburgh, Pennsylvania, United States of America
-- [Business Analyst - Data, Modeling & Analytics](https://pnc.wd5.myworkdayjobs.com/External/job/Two-Tower-Center-NJ260/Business-Analyst---Data--Modeling---Analytics_R244959-1/apply) — PNC · East Brunswick, New Jersey, United States of America
-- [Technology Undergraduate Intern](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1/apply) — PNC · Pittsburgh, Pennsylvania, United States of America
-- [Liquidity Data Implementation - Team Lead](https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Liquidity-Data-Implementation---Team-Lead_R-793170/apply) — State Street · Bangalore, Karnātaka, India
-- [Front-Office Software Technical Trading Engineers AVP (API, ETL, Java, C#), AVP - Charles River Development](https://statestreet.wd1.myworkdayjobs.com/Global/job/New-York-New-York/Post-Production-Support-Technical-Developer---Investment-Trading-Software_R-796991/apply) — State Street · New York, New York, United States of America
-- [Anti-Money Laundering - Senior Associate](https://statestreet.wd1.myworkdayjobs.com/Global/job/Hyderabad-India/Anti-Money-Laundering---Senior-Associate_R-798882/apply) — State Street · Hyderabad, Telangāna, India
-- [Alpha Product - Interoperability Manager - AVP](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Alpha-Product---Interoperability-Manager---AVP_R-799116/apply) — State Street · Quincy, Massachusetts, United States of America
-- [Alpha Data Services Senior Business Analyst - IBOR ABOR - VP](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Alpha-Data-Services-Senior-Business-Analyst---IBOR-ABOR---VP_R-799280/apply) — State Street · Quincy, Massachusetts, United States of America
-- [Platform Services – Open Architecture Product Strategy - Managing Director](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Platform-Services---Open-Architecture-Product-Strategy---Managing-Director_R-799610/apply) — State Street · Boston, Massachusetts, United States of America
-- [Head of Data Product & Governance, Managing Director](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Head-of-Data-Product---Governance--Managing-Director_R-799753/apply) — State Street · Boston, Massachusetts, United States of America
-- [State Street Markets Entry-Level Rotational – Professional Development Program, Senior Associate](https://statestreet.wd1.myworkdayjobs.com/Global/job/Tokyo-Japan/State-Street-Markets-Entry-Level-Rotational---Professional-Development-Program--Senior-Associate_R-799889-1/apply) — State Street · Tokyo, Tokyo, Japan
-- [Lead Business Analyst - Investment Accounting / Middle Office - Business Services - # 3](https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Lead-Business-Analyst---Investment-Accounting---Middle-Office---Business-Services-----3_R-800158/apply) — State Street · Princeton, New Jersey, United States of America
-- [Lead Business Analyst - Investment Accounting / Middle Office - Business Services # 2](https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Lead-Business-Analyst---Investment-Accounting---Middle-Office---Business-Services---2_R-800161-1/apply) — State Street · Princeton, New Jersey, United States of America
-- [Lead Business Analyst - Investment Accounting / Middle Office - Business Services #4](https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Lead-Business-Analyst---Investment-Accounting---Middle-Office---Business-Services--4_R-800162/apply) — State Street · Princeton, New Jersey, United States of America
-- [Global Billing Operations - Emerging Lead](https://statestreet.wd1.myworkdayjobs.com/Global/job/Chennai-India/Global-Billing-Operations---Emerging-Lead_R-800407/apply) — State Street · Chennai, Tamil Nādu, India
-- [Global Billing Operations - Emerging Lead](https://statestreet.wd1.myworkdayjobs.com/Global/job/Chennai-India/Global-Billing-Operations---Emerging-Lead_R-800412/apply) — State Street · Chennai, Tamil Nādu, India
-- [Process Improvement, VP](https://statestreet.wd1.myworkdayjobs.com/Global/job/Hangzhou-China/Process-Improvement--VP_R-801135-1/apply) — State Street · Hangzhou, Zhejiang, China
-- [Anti-Money Laundering - Manager](https://statestreet.wd1.myworkdayjobs.com/Global/job/Hyderabad-India/Anti-Money-Laundering---Manager_R-801138/apply) — State Street · Hyderabad, Telangāna, India
-- [Compliance Manager, Vice President](https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Compliance-Manager--Vice-President_R-801397-1/apply) — State Street · Dublin 2, Dublin, Ireland
-- [Cyber Fusion Operations Analyst](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Cyber-Fusion-Operations-Analyst-2_R-801459/apply) — State Street · Quincy, Massachusetts, United States of America
-- [Test Lead, Vice President](https://statestreet.wd1.myworkdayjobs.com/Global/job/Coimbatore-India/Test-Lead--Vice-President_R-801881-1/apply) — State Street · Coimbatore, Tamil Nādu, India
-- [Transfer Agency, Associate 1](https://statestreet.wd1.myworkdayjobs.com/Global/job/Kilkenny-Ireland/Transfer-Agency--Associate-1_R-801907/apply) — State Street · Kilkenny, Kilkenny, Ireland
-- [Transfer Agency - Investor and Distributor Services, Associate 1](https://statestreet.wd1.myworkdayjobs.com/Global/job/Kilkenny-Ireland/Transfer-Agency---Investor-and-Distributor-Services--Associate-1-1_R-801909/apply) — State Street · Kilkenny, Kilkenny, Ireland
-- [Transfer Agency - Registration Services, Associate 2](https://statestreet.wd1.myworkdayjobs.com/Global/job/Kilkenny-Ireland/Transfer-Agency---Registration-Services--Associate-2_R-801910/apply) — State Street · Kilkenny, Kilkenny, Ireland
-- [Core Operations, Associate 2](https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Core-Operations--Associate-2_R-802521/apply) — State Street · Bangalore, Karnātaka, India
-- [Relationship Banker 1-  Oswego Meijer- $1,500 Sign-On Bonus](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Oswego-IL/Relationship-Banker-1---Oswego-Meijer---1-500-Sign-On-Bonus_2026-0037323/apply) — U.S. Bank · Oswego, IL, United States
-- [Business Banking Post Underwriter - Conventional](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Gresham-OR/Business-Banking-Post-Underwriter---Conventional_2026-0037406/apply) — U.S. Bank · Gresham, OR, United States
-- [Senior Security Incident Manager](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Cincinnati-OH/Senior-Security-Incident-Manager_2026-0037501/apply) — U.S. Bank · Cincinnati, OH, United States
-- [Product Manager](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Chicago-IL/Product-Manager_2026-0037520/apply) — U.S. Bank · Chicago, IL, United States
-- [Senior Corporate Counsel](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Cincinnati-OH/Senior-Corporate-Counsel_2026-0037554/apply) — U.S. Bank · Cincinnati, OH, United States
-- [Custody Operations Analyst](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Saint-Paul-MN/Custody-Operations-Analyst_2026-0037876/apply) — U.S. Bank · Saint Paul, MN, United States
-- [Operations Processor](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Tempe-AZ/Operations-Processor_2026-0038163-1/apply) — U.S. Bank · Tempe, AZ, United States
-- [Alternative Investment Accountant Senior](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Milwaukee-WI/Alternative-Investment-Accountant-Senior_2026-0038326/apply) — U.S. Bank · Milwaukee, WI, United States
-- [Payments Associate](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Saint-Paul-MN/Payments-Associate_2026-0038327/apply) — U.S. Bank · Saint Paul, MN, United States
-- [Alternative Investments Accountant](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Hackensack-NJ/Alternative-Investments-Accountant_2026-0038668/apply) — U.S. Bank · Hackensack, NJ, United States
-- [Sr Relationship Banker - Cornelius, OR](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Cornelius-OR/Sr-Relationship-Banker---Cornelius--OR_2026-0038692/apply) — U.S. Bank · Cornelius, OR, United States
-- [Appraisal Reviewer](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Cincinnati-OH/Appraisal-Reviewer_2026-0039040/apply) — U.S. Bank · Cincinnati, OH, United States
-- [Personal Banker-Universal Branch Format Madison & 55th St.](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/Personal-Banker-Universal-Branch-Format-Madison---55th-St_R-578401-1) — Wells Fargo · NEW YORK, NY
-- [Supplier Finance Sales & Portfolio Onboarding Specialist](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/Supplier-Finance-Sales---Portfolio-Onboarding-Specialist_R-582901) — Wells Fargo · 3 Locations
-- [Teller Part Time Newport News](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEWPORT-NEWS-VA/Teller-Part-Time-Newport-News_R-583346) — Wells Fargo · NEWPORT NEWS, VA
-- [Branch Manager Greater Volusia](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/PORT-ORANGE-FL/Branch-Manager-Greater-Volusia_R-583809) — Wells Fargo · 9 Locations
-- [Teller Part Time Los Angeles Beverly Fairfax](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/LOS-ANGELES-CA/Teller-Part-Time-Los-Angeles-Beverly-Fairfax_R-583849) — Wells Fargo · LOS ANGELES, CA
-- [Senior Premier Banker Central Atlanta](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/ATLANTA-GA/Senior-Premier-Banker-Central-Atlanta_R-584400) — Wells Fargo · 2 Locations
-- [Associate Administrative Assitant](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Taguig-City-Philippines/Associate-Administrative-Assitant_R-585893) — Wells Fargo · Taguig City, Philippines
-- [Teller WI Waupun](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/WAUPUN-WI/Teller-WI-Waupun_R-586807) — Wells Fargo · WAUPUN, WI
-- [Teller Part Time Louisa Branch](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/LOUISA-VA/Teller-Part-Time-Louisa-Branch_R-588277) — Wells Fargo · LOUISA, VA
-- [Content Design Associate](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Content-Design-Associate_R-588485-1) — Wells Fargo · Hyderabad, India
-- [Senior Balance Sheet Management Analyst (BSIRRM-Change Management)](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/Senior-Balance-Sheet-Management-Analyst--BSIRRM-Change-Management-_R-588858-1) — Wells Fargo · CHARLOTTE, NC
-- [Operations Associate Manager](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/TAGUIG-CITY-00/Operations-Associate-Manager_R-589640) — Wells Fargo · TAGUIG CITY, 00
-- [Securities Operations Associate-Trade settlement](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Securities-Operations-Associate_R-589934) — Wells Fargo · Bengaluru, India
-- [Senior Premier Banker Regency](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/OMAHA-NE/Senior-Premier-Banker-Regency_R-589978) — Wells Fargo · OMAHA, NE
-- [Securities Operations Associate](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Securities-Operations-Associate_R-590285) — Wells Fargo · Bengaluru, India
-- [Relationship Banker Apple Valley](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/APPLE-VALLEY-CA/Relationship-Banker-Apple-Valley_R-590315-1) — Wells Fargo · APPLE VALLEY, CA
-- [Personal Banker Park Ridge](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/PARK-RIDGE-NJ/Personal-Banker-Park-Ridge_R-591405) — Wells Fargo · PARK RIDGE, NJ
-- [Teller Part Time Hershberger](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/ROANOKE-VA/Teller-Part-Time-Hershberger_R-591461) — Wells Fargo · ROANOKE, VA
-- [Senior Operations Processor](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/TEMPE-AZ/Senior-Operations-Processor_R-591581) — Wells Fargo · TEMPE, AZ
-- [Personal Banker Newberry Main](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEWBERRY-SC/Personal-Banker-Newberry-Main_R-592850-1) — Wells Fargo · NEWBERRY, SC
-- [Personal Banker South Columbus GA](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/COLUMBUS-GA/Personal-Banker-South-Columbus-GA_R-592861) — Wells Fargo · COLUMBUS, GA
-- [Lending Operations Associate Manager](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Taguig-City-Philippines/Lending-Operations-Associate-Manager_R-592904) — Wells Fargo · Taguig City, Philippines
-- [Lead Customer Service Representative (Spanish Bilingual)](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Taguig-City-Philippines/Lead-Customer-Service-Representative--Spanish-Bilingual-_R-592909) — Wells Fargo · Taguig City, Philippines
-- [Associate Loan servicing representative](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Associate-Loan-servicing-representative_R-593034) — Wells Fargo · Hyderabad, India
-- [Teller Part Time Calvine Plaza](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SACRAMENTO-CA/Teller-Part-Time-Calvine-Plaza_R-593259) — Wells Fargo · SACRAMENTO, CA
-- [Senior Java Software Engineer](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/Senior-Java-Software-Engineer_R-593378) — Wells Fargo · NEW YORK, NY
-- [Personal Banker Southern Sacramento Valley District](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SACRAMENTO-CA/Personal-Banker-Southern-Sacramento-Valley-District_R-593666-1) — Wells Fargo · 2 Locations
-- [Lead Software Engineer- Java Fullstack  Developer](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Software-Engineer--Java-Fullstack--Developer_R-593701) — Wells Fargo · Bengaluru, India
-- [Lead Software Engineer - Java Full stack Developer](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---Java-Full-stack-Developer_R-593703-1) — Wells Fargo · Hyderabad, India
-- [Securities Trading Program Analyst – Cash Equities Trading](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/Securities-Trading-Program-Analyst---Cash-Equities-Trading_R-593799) — Wells Fargo · NEW YORK, NY
-- [Personal Banker (SAFE)(U)Toms River Be Le Plaza Branch](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/TOMS-RIVER-NJ/Personal-Banker--SAFE--U-Toms-River-Be-Le-Plaza-Branch_R-593863) — Wells Fargo · TOMS RIVER, NJ
-- [Teller Part Time Mira Mesa](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SAN-DIEGO-CA/Teller-Part-Time-Mira-Mesa_R-593864) — Wells Fargo · SAN DIEGO, CA
-- [Personal Banker (SAFE)Whiting Crestwood](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/MANCHESTER-TOWNSHIP-NJ/Personal-Banker--SAFE-Whiting-Crestwood_R-593866-1) — Wells Fargo · MANCHESTER TOWNSHIP, NJ
-- [Personal Banker Winter Park Aloma](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/LONGWOOD-FL/Personal-Banker-Winter-Park-Aloma_R-593886) — Wells Fargo · LONGWOOD, FL
-- [Teller Part Time Beaverton Hillsdale Hwy](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/BEAVERTON-OR/Teller-Part-Time-Beaverton-Hillsdale-Hwy_R-593900-1) — Wells Fargo · BEAVERTON, OR
-- [Teller Part Time Grant Pass](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/GRANTS-PASS-OR/Teller-Part-Time-Grant-Pass_R-593939) — Wells Fargo · GRANTS PASS, OR
-- [Relationship Banker Las Cruces N Main](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/LAS-CRUCES-NM/Relationship-Banker-Las-Cruces-N-Main_R-593940-1) — Wells Fargo · LAS CRUCES, NM
-- [Personal Banker Billings Downtown](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/BILLINGS-MT/Personal-Banker-Billings-Downtown_R-593957) — Wells Fargo · BILLINGS, MT
-- [Personal Banker  Billings Homestead Park](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/BILLINGS-MT/Personal-Banker--Billings-Homestead-Park_R-593962) — Wells Fargo · BILLINGS, MT
-- [Teller Bilingual Part Time East Coachella](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/COACHELLA-CA/Teller-Bilingual-Part-Time-East-Coachella_R-593977) — Wells Fargo · COACHELLA, CA
-- [Personal Banker Wicker Park](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHICAGO-IL/Personal-Banker-Wicker-Park_R-594070) — Wells Fargo · CHICAGO, IL
-- [Teller Part Time Satyr Hill](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/PARKVILLE-MD/Teller-Part-Time-Satyr-Hill_R-594103) — Wells Fargo · PARKVILLE, MD
-- [Personal Banker Bellevue Spring](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/BELLEVUE-WA/Personal-Banker-Bellevue-Spring_R-594135) — Wells Fargo · BELLEVUE, WA
-- [Personal Banker GILLETTE, WY](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/GILLETTE-WY/Personal-Banker-GILLETTE--WY_R-594142) — Wells Fargo · GILLETTE, WY
-- [Teller Part Time San Juan Capistrano](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SAN-JUAN-CAPISTRANO-CA/Teller-Part-Time-San-Juan-Capistrano_R-594170) — Wells Fargo · SAN JUAN CAPISTRANO, CA
-- [Teller Geneva Orem](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/OREM-UT/Teller-Geneva-Orem_R-594180) — Wells Fargo · OREM, UT
-- [Senior Premier Banker North Orange County District](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/PLACENTIA-CA/Senior-Premier-Banker-North-Orange-County-District_R-594237) — Wells Fargo · 8 Locations
-- [Personal Banker Victoria North TX](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/VICTORIA-TX/Personal-Banker-Victoria-North-TX_R-594243) — Wells Fargo · VICTORIA, TX
-- [Personal Banker Magnolia Heritage Green, DeNovo](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/MAGNOLIA-TX/Personal-Banker-Magnolia-Heritage-Green--DeNovo_R-594245) — Wells Fargo · 3 Locations
-- [Personal Banker Wichita Falls](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/WICHITA-FALLS-TX/Personal-Banker-Wichita-Falls_R-594254) — Wells Fargo · 2 Locations
-- [Personal Banker - Sunnyside, NY](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/FLUSHING-NY/Personal-Banker---Sunnyside--NY_R-594256) — Wells Fargo · FLUSHING, NY
-- [Personal Banker - Roving - Nashville, TN](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NASHVILLE-TN/Personal-Banker---Roving---Nashville--TN_R-594261) — Wells Fargo · 4 Locations
-- [Branch Manager - Nashville, TN](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NASHVILLE-TN/Branch-Manager---Nashville--TN_R-594263) — Wells Fargo · NASHVILLE, TN
-- [Teller - Full-Time - Hermitage, TN](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/HERMITAGE-TN/Teller---Full-Time---Hermitage--TN_R-594265) — Wells Fargo · HERMITAGE, TN
-- [Bilingual Spanish Personal Banker Sacramento Capital District](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SACRAMENTO-CA/Bilingual-Spanish-Personal-Banker-Sacramento-Capital-District_R-594266) — Wells Fargo · 3 Locations
-- [Relationship Banker Cajon Trail District](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/FONTANA-CA/Relationship-Banker-Cajon-Trail-District_R-594273) — Wells Fargo · 8 Locations
-- [Branch Manager Route 66 Corridor District](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SAN-DIMAS-CA/Branch-Manager-Route-66-Corridor-District_R-594276) — Wells Fargo · SAN DIMAS, CA
-- [Branch Manager Omaha District](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/RALSTON-NE/Branch-Manager-Omaha-District_R-594278) — Wells Fargo · 3 Locations
-- [Relationship Banker Grand Island Conestoga](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/GRAND-ISLAND-NE/Relationship-Banker-Grand-Island-Conestoga_R-594279) — Wells Fargo · GRAND ISLAND, NE
-- [Teller Part Time Doral City Place](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/DORAL-FL/Teller-Part-Time-Doral-City-Place_R-594387) — Wells Fargo · DORAL, FL
-- [Teller Part Time Los Angeles Florence Avenue](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/LOS-ANGELES-CA/Teller-Part-Time-Los-Angeles-Florence-Avenue_R-594403) — Wells Fargo · LOS ANGELES, CA
+- [Marketing Product Management](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014880) — American Express · Bangkok, Central, Thailand
+- [Fraud & Customer Care Specialist (French & English)](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015483) — American Express · Madrid, Spain
+- [Customer Care Professional with advanced English & French  skills - Know Your Customer](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016653) — American Express · BA, Argentina
+- [Compliance Analyst](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016744) — American Express · Bangkok, Central, Thailand
+- [Customer Service Analyst T2-II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016983) — American Express · Gurugram, HR, India
+- [New Accounts Analyst](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017085) — American Express · Gurugram, HR, India
+- [Analyst - Operations](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017268) — American Express · Gurugram, HR, India
+- [Analyst-Compliance](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017316) — American Express · Kuala Lumpur, KUL, Malaysia
+- [Director - Cybersecurity - Data Security Automation & AI Engineering](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017411) — American Express · Phoenix, AZ, United States
+- [Senior Cybersecurity Engineer II - Data Security](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017541) — American Express · Phoenix, AZ, United States
+- [Software Engineer II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017575) — American Express · Phoenix, AZ, United States
+- [Analyst-Compliance; Termination of Accounts](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017827) — American Express · Phoenix, AZ, United States
+- [Analyst-Compliance](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017970) — American Express · Gurugram, HR, India
+- [Senior Financial Analyst](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018266) — American Express · Gurugram, HR, India
+- [Lead Analyst](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018308) — American Express · Gurugram, HR, India
+- [Vice President, Loans Modeling & Analytics (CLO/CFO)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84969) — BNY · Pittsburgh, PA, United States
+- [Lead Data Platform Engineer](https://citi.eightfold.ai/careers/job/859038104842) — Citi · IRVING, Texas, United States of America, JACKSONVILLE, Florida, United States of America, TAMPA, Florida, United States of America
+- [Banamex Ejecutivo de Cta PYME en Distrito GDL Centro](https://citi.eightfold.ai/careers/job/859038233211) — Citi · GUADALAJARA, Jalisco, Mexico
+- [LinuxONE (z/VM and RHEL) Infrastructure Solutions Engineer](https://citi.eightfold.ai/careers/job/859038320515) — Citi · WARSAW, Poland
+- [Engineering and Delivery Lead](https://citi.eightfold.ai/careers/job/859038473364) — Citi · JERSEY CITY, New Jersey, United States of America
+- [Engineering and Delivery Lead](https://citi.eightfold.ai/careers/job/859038484011) — Citi · TAMPA, Florida, United States of America
+- [Fraud Operations Senior Supervisor](https://citi.eightfold.ai/careers/job/859038640424) — Citi · PUNE, Mahārāshtra, India
+- [Early Careers Program Management Senior Analyst](https://citi.eightfold.ai/careers/job/859038863382) — Citi · TAMPA, Florida, United States of America
+- [Equities Electronic Trading Business Analyst Lead, Vice President](https://citi.eightfold.ai/careers/job/859039237269) — Citi · NEW YORK, New York, United States of America
+- [Policy Execution and Oversight 2nd LOD Senior Analyst, Assistant Vice President](https://citi.eightfold.ai/careers/job/859039350035) — Citi · MUMBAI, Mahārāshtra, India
+- [Senior Java, Spring Boot and AI Developer](https://citi.eightfold.ai/careers/job/859039459153) — Citi · PUNE, Mahārāshtra, India
+- [Part-Time Universal Banker (20 Hours), Steinway Street Branch](https://citi.eightfold.ai/careers/job/859039511081) — Citi · ASTORIA, New York, United States of America
+- [Services Global Solution Sales Lead, Industrials - Senior Vice President](https://citi.eightfold.ai/careers/job/859039535081) — Citi · NEW YORK, New York, United States of America, CHICAGO, Illinois, United States of America, IRVING, Texas, United States of America, MIAMI, Florida, United States of America, NEW CASTLE, Delaware, United States of America, TAMPA, Florida, United States of America
+- [XVA Trader, Cross Asset](https://citi.eightfold.ai/careers/job/859039560141) — Citi · PARIS, France
+- [Credit Risk Senior Analyst, Assistant Vice President](https://citi.eightfold.ai/careers/job/859039653254) — Citi · MUMBAI, Mahārāshtra, India
+- [Senior Credit Officer, Commercial Lending — Vice President](https://citi.eightfold.ai/careers/job/859039653344) — Citi · MUMBAI, Mahārāshtra, India
+- [Head Universal Banker, Broadway & Marcy Branch](https://citi.eightfold.ai/careers/job/859039744526) — Citi · BROOKLYN, New York, United States of America
+- [Senior Analyst, Strategy, Data Analytics & Transformation (VP level)](https://morganstanley.eightfold.ai/careers/job/549801668518) — Morgan Stanley · Purchase, New York, United States of America, Alpharetta, Georgia, United States of America, Sandy, Utah, United States of America
+- [Wealth Management Associate](https://morganstanley.eightfold.ai/careers/job/549801829816) — Morgan Stanley · Atlanta, Georgia, United States of America
+- [Finance Associate](https://morganstanley.eightfold.ai/careers/job/549801836617) — Morgan Stanley · Glasgow, United Kingdom
+- [Compensation Accounting - Deferred Compensation - Director (AVP Equivalent)](https://morganstanley.eightfold.ai/careers/job/549801836728) — Morgan Stanley · Glasgow, United Kingdom
+- [Non Producing, Branch Manager](https://morganstanley.eightfold.ai/careers/job/549801973472) — Morgan Stanley · Fort Worth, Texas, United States of America
+- [Institutional Client Specialist, Associate/AVP - Arizona](https://morganstanley.eightfold.ai/careers/job/549802003851) — Morgan Stanley · Tempe, Arizona, United States of America, New York, New York, United States of America, Purchase, New York, United States of America, South Jordan, Utah, United States of America
+- [Investment Management - Trading Assistant, Associate, Singapore](https://morganstanley.eightfold.ai/careers/job/549802008815) — Morgan Stanley · Singapore, Singapore
+- [Markets Intelligence Strategic Initiatives Senior Business Strategy Analyst, Officer](https://statestreet.wd1.myworkdayjobs.com/Global/job/London-England/Markets-Intelligence-Strategic-Initiatives-Senior-Business-Strategy-Analyst--Officer_R-799319-1/apply) — State Street · London, London, United Kingdom
+- [Middle Office - Production Support - Officer](https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Middle-Office---Production-Support---Officer_R-799628-1/apply) — State Street · Bangalore, Karnātaka, India
+- [AI Engineering Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273/apply) — State Street · Cambridge, Massachusetts, United States of America
+- [Corporate Banking Operations, Team Lead](https://statestreet.wd1.myworkdayjobs.com/Global/job/HINJEWADI-PUNE/Corporate-Banking-Operations--Team-Lead_R-801307/apply) — State Street · Pune, Mahārāshtra, India
+- [Middle Office - Manager](https://statestreet.wd1.myworkdayjobs.com/Global/job/Mumbai-India/Middle-Office---Manager_R-801525/apply) — State Street · Mumbai, Mahārāshtra, India
+- [Middle Office - Officer](https://statestreet.wd1.myworkdayjobs.com/Global/job/Hyderabad-India/Middle-Office---Officer_R-801872/apply) — State Street · Hyderabad, Telangāna, India
+- [Senior Threat Hunter](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Minneapolis-MN/Senior-Threat-Hunter_2026-0037256-1/apply) — U.S. Bank · Minneapolis, MN, United States
+- [ARES Product Owner - Operations](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Saint-Paul-MN/ARES-Product-Owner---Operations_2026-0037270/apply) — U.S. Bank · Saint Paul, MN, United States
+- [Change Enablement Risk Lead](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Minneapolis-MN/Change-Enablement-Risk-Lead_2026-0037589-1/apply) — U.S. Bank · Minneapolis, MN, United States
+- [Compliance Team Lead-Mutual Fund](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Milwaukee-WI/Compliance-Team-Lead-Mutual-Fund_2026-0037651/apply) — U.S. Bank · Milwaukee, WI, United States
+- [Senior Funds Transfer Pricing (FTP) Analyst](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Minneapolis-MN/Senior-Funds-Transfer-Pricing--FTP--Analyst_2026-0037796/apply) — U.S. Bank · Minneapolis, MN, United States
+- [Finance Manager](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Cincinnati-OH/Finance-Manager_2026-0037888/apply) — U.S. Bank · Cincinnati, OH, United States
+- [Credit Review Specialist](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Knoxville-TN/Credit-Review-Specialist_2026-0038427/apply) — U.S. Bank · Knoxville, TN, United States
+- [Gateway Support (Tier 1)](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Remote-TN/Gateway-Support--Tier-1-_2026-0038648/apply) — U.S. Bank · Remote, TN, United States
+- [Wealth Management Client Associate](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Pasadena-CA/Wealth-Management-Client-Associate_2026-0038697/apply) — U.S. Bank · Pasadena, CA, United States
+- [Financial & Regulatory Reporting Associate](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Charlotte-NC/Financial---Regulatory-Reporting-Associate_2026-0038975-1/apply) — U.S. Bank · Charlotte, NC, United States
+- [Financial & Regulatory Reporting Senior Associate](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Charlotte-NC/Financial---Regulatory-Reporting-Senior-Associate_2026-0038978-1/apply) — U.S. Bank · Charlotte, NC, United States
+- [Financial & Regulatory Reporting Supervisor](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Charlotte-NC/Financial---Regulatory-Reporting-Supervisor_2026-0038981/apply) — U.S. Bank · Charlotte, NC, United States
+- [Financial and Regulatory Reporting Manager](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Charlotte-NC/Financial-and-Regulatory-Reporting-Manager_2026-0038983/apply) — U.S. Bank · Charlotte, NC, United States
+- [Sr. Relationship Banker-OH Ashtabula Park](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Ashtabula-OH/Sr-Relationship-Banker-OH-Ashtabula-Park_2026-0039179/apply) — U.S. Bank · Ashtabula, OH, United States
+- [Director of Performance Insights & Strategy Branch Banking](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/IRVING-TX/Director-of-Performance-Insights---Strategy-Branch-Banking_R-589183-1) — Wells Fargo · 2 Locations
+- [Personal Banker North Platte](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NORTH-PLATTE-NE/Personal-Banker-North-Platte_R-591429) — Wells Fargo · NORTH PLATTE, NE
+- [Teller North Henry](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/STOCKBRIDGE-GA/Teller-North-Henry_R-592884) — Wells Fargo · STOCKBRIDGE, GA
+- [Model Governance Senior Manager](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Model-Governance-Senior-Manager_R-593481-2) — Wells Fargo · Bengaluru, India
+- [Lead Operations Processor - GTM-1](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/TAGUIG-CITY-00/Lead-Operations-Processor---GTM-1_R-593683) — Wells Fargo · TAGUIG CITY, 00
+- [Teller Brookdale](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/BROOKLYN-CENTER-MN/Teller-Brookdale_R-594424-1) — Wells Fargo · BROOKLYN CENTER, MN
+- [Personal Banker Lemoore CA](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/LEMOORE-CA/Personal-Banker-Lemoore-CA_R-594545) — Wells Fargo · 2 Locations
+- [Associate Bank Financial Advisor](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CORAL-SPRINGS-FL/Associate-Bank-Financial-Advisor_R-594603-1) — Wells Fargo · CORAL SPRINGS, FL
