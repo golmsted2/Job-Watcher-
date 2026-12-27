@@ -1,78 +1,411 @@
-# Job changes for 2026-12-26
+# Job changes for 2026-12-27
 
 ## New postings
 
-- [In-Business Risk 1lod Sr. Lead](https://citi.eightfold.ai/careers/job/859038183458) — Citi · TAMPA, Florida, United States of America
-- [Senior Architectural and Engineering Lead](https://citi.eightfold.ai/careers/job/859038484005) — Citi · JERSEY CITY, New Jersey, United States of America
-- [Application Support Engineer](https://citi.eightfold.ai/careers/job/859039399087) — Citi · PUNE, Mahārāshtra, India
-- [AI Developer/ AI Engineer](https://citi.eightfold.ai/careers/job/859039541172) — Citi · IRVING, Texas, United States of America
-- [Relationship Banker I - Lynden, WA](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Lynden-WA/Relationship-Banker-I---Lynden--WA_2026-0039229/apply) — U.S. Bank · Lynden, WA, United States
+- [Senior Python Engineer](https://citi.eightfold.ai/careers/job/859038126675) — Citi · IRVING, Texas, United States of America
+- [Data Quality Analyst 1, Officer](https://citi.eightfold.ai/careers/job/859039237501) — Citi · TAGUIG, Philippines
+- [Lead Software Engineer - Python / AI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210677956) — JPMorgan Chase · LONDON, LONDON, United Kingdom
+- [Lead Software Engineer - Java](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774912) — JPMorgan Chase · GLASGOW, LANARKSHIRE, United Kingdom
+- [Associate Banker, 30 Hours, Downtown Washington, DC Area - Multiple Locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210781962) — JPMorgan Chase · Washington, DC, United States
+- [Associate Banker, 30 Hours, Northeast Houston/Humble/Spring, TX Area- Multiple Locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782745) — JPMorgan Chase · Humble, TX, United States
+- [Associate Banker, 30 Hours, Denton, TX Area - Multiple Locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782934) — JPMorgan Chase · Denton, TX, United States
+- [Lead Software Engineer: DevOps & Infrastructure](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210785531) — JPMorgan Chase · OH, United States
+- [Java Lead Software Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788784) — JPMorgan Chase · GLASGOW, LANARKSHIRE, United Kingdom
+- [Lead Software Engineer - Full Stack/Java/ React](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793824) — JPMorgan Chase · Palo Alto, CA, United States
+- [Compliance Disclosure of Interest Data Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794554) — JPMorgan Chase · Hyderabad, Telangana, India
+- [Lead Software Engineer- Java Lead](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796738) — JPMorgan Chase · Houston, TX, United States
+- [Applied AI/LLM Lead Product Manager - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210798548) — JPMorgan Chase · LONDON, LONDON, United Kingdom
+- [Vice President, Corporate Travel Sales, Chase Travel](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805872) — JPMorgan Chase · United States
+- [JPMorgan Wealth Management - Client Service Leader, Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809021) — JPMorgan Chase · Columbus, OH, United States
+- [Software Engineer III - C#/.Net](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809659) — JPMorgan Chase · BOURNEMOUTH, DORSET, United Kingdom
+- [Branch Manager - 19th St and Fritts Blvd (New Build) - Moore, OK](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812026) — JPMorgan Chase · Moore, OK, United States
+- [Sales Support Associate II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812270) — JPMorgan Chase · New York, NY, United States
+- [Software Engineer III- Mainframe](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812298) — JPMorgan Chase · Jersey City, NJ, United States
+- [Lead Software Engineer - Java and Python](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813245) — JPMorgan Chase · Tampa, FL, United States
+- [Part Time (30 hours) Associate Banker Chinatown Grant Branch, San Francisco, CA Bilingual Cantonese Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813287) — JPMorgan Chase · San Francisco, CA, United States
+- [Senior Auditor Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814301) — JPMorgan Chase · LONDON, United Kingdom
+- [Associate Relationship Banker - New Berlin - New Berlin, WI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814521) — JPMorgan Chase · New Berlin, WI, United States
+- [Senior Lead Cybersecurity Architect](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815010) — JPMorgan Chase · Plano, TX, United States
+- [Asset Associate II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815209) — JPMorgan Chase · Jersey City, NJ, United States
+- [Vice President, Event Marketing-Chase Auto](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815237) — JPMorgan Chase · Plano, TX, United States
+- [Relationship Banker - Long Beach Market - Long Beach CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815362) — JPMorgan Chase · Long Beach, CA, United States
+- [Java / AWS Senior Lead Software Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815530) — JPMorgan Chase · Jersey City, NJ, United States
+- [Java / AWS Lead Software Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815558) — JPMorgan Chase · Jersey City, NJ, United States
+- [Executive Director - India Lead OTC Derivative Settlement](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815823) — JPMorgan Chase · Mumbai, Maharashtra, India
+- [Software Engineer II - Observability Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815992) — JPMorgan Chase · Tampa, FL, United States
+- [Sr Manager of Software Engineering- Containers/AISecOps](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816028) — JPMorgan Chase · Jersey City, NJ, United States
+- [Relationship Banker - Holly Springs Town Center - Holly Springs, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816243) — JPMorgan Chase · Holly Springs, NC, United States
+- [Tech Risk and Controls Lead - Citizen Development Governance & Analytics](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816403) — JPMorgan Chase · Plano, TX, United States
+- [Relationship Banker - Raleigh Durham West Area - Durham, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816729) — JPMorgan Chase · Durham, NC, United States
+- [Private Client Banker-Downtown Fredericksburg Branch- Fredericksburg, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816768) — JPMorgan Chase · Fredericksburg, TX, United States
+- [Associate Relationship Banker - Hermitage Hills - Hermitage, TN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816783) — JPMorgan Chase · Hermitage, TN, United States
+- [Experience Design, SMB Payments - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816836) — JPMorgan Chase · New York, NY, United States
+- [Executive Director - Client Service Director, Operational Excellence Solution Center](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816842) — JPMorgan Chase · Tampa, FL, United States
+- [Global Dining Manager, Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816908) — JPMorgan Chase · New York, NY, United States
+- [Senior Associate, Campaign Manager- Auto Marketing](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816957) — JPMorgan Chase · Wilmington, DE, United States
+- [Private Client Banker - Parkwood Branch-Friendswood, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817067) — JPMorgan Chase · Friendswood, TX, United States
+- [Lead Software Engineer - Java/AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817106) — JPMorgan Chase · Tampa, FL, United States
+- [Part Time (30 Hours) Associate Banker, Brookhurst and Chapman Branch, Garden Grove, CA Bilingual Vietnamese Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817122) — JPMorgan Chase · Garden Grove, CA, United States
+- [Private Client Banker - La Mirada Mall - La Mirada, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817155) — JPMorgan Chase · La Mirada, CA, United States
+- [Full-Stack React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817157) — JPMorgan Chase · Jersey City, NJ, United States
+- [Credit Support Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817317) — JPMorgan Chase · Bengaluru, Karnataka, India
+- [Relationship Banker - Longwood Plaza - Longwood, FL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817449) — JPMorgan Chase · Longwood, FL, United States
+- [Lead Credit Officer, Asset Based Lending - Investment Bank -Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817577) — JPMorgan Chase · New York, NY, United States
+- [Part time (30 Hour) Associate Banker - West Palm Bay - Palm Bay, FL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817611) — JPMorgan Chase · Palm Bay, FL, United States
+- [Full Time Associate Banker, Ramona Branch, Ramona, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817646) — JPMorgan Chase · Ramona, CA, United States
+- [Branch Manager - Austin Northwest Market - Austin, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817715) — JPMorgan Chase · Austin, TX, United States
+- [Firmwide Impact Marketing & Communications - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817786) — JPMorgan Chase · Hong Kong
+- [Operations - India 2027 ReEntry Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817788) — JPMorgan Chase · India
+- [Credit Support Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817801) — JPMorgan Chase · Bengaluru, Karnataka, India
+- [Client Services Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817827) — JPMorgan Chase · Dublin, Ireland
+- [Relationship Banker (New Build) – Austin Crossing – Miamisburg, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817996) — JPMorgan Chase · Miamisburg, OH, United States
+- [Part Time (30 hours) Associate Banker, Placerville Branch, Placerville, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818064) — JPMorgan Chase · Placerville, CA, United States
+- [Relationship Banker - Belton Branch - Belton, MO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818090) — JPMorgan Chase · Belton, MO, United States
+- [Senior Private Client Banker- Cambridge, MA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818307) — JPMorgan Chase · Cambridge, MA, United States
+- [Private Client Banker - South Blvd - Charlotte, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818319) — JPMorgan Chase · Charlotte, NC, United States
+- [Branch Operations Lead - Charlotte Southpark - Charlotte, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818337) — JPMorgan Chase · Charlotte, NC, United States
+- [Senior Associate, Event Marketing-Chase Auto](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818371) — JPMorgan Chase · Plano, TX, United States
+- [Associate Banker, 20 Hours, Indianapolis, IN - West Michigan Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818481) — JPMorgan Chase · Indianapolis, IN, United States
+- [Associate Banker, 30 Hours, Duluth, GA - Sugarloaf and Meadow Church Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818529) — JPMorgan Chase · Duluth, GA, United States
+- [Exchange Traded Funds Create-Redeem Operations Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818730) — JPMorgan Chase · New York, NY, United States
+- [Associate Counsel, Legal Support (Transactional)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818735) — JPMorgan Chase · Ciudad Autónoma de Buenos Aires, Argentina
+- [Branch Operations Lead - Berry Farms Branch - Franklin, TN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818754) — JPMorgan Chase · Franklin, TN, United States
+- [Branch Operations Lead -North Tarrant Market, North Richland Hills , TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818816) — JPMorgan Chase · North Richland Hills, TX, United States
+- [Product Manager Client Experience  - Payments - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818817) — JPMorgan Chase · Jersey City, NJ, United States
+- [Personalization Experience & Strategy Lead](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818849) — JPMorgan Chase · OH, United States
+- [Relationship Banker - Greer Branch - Taylors, SC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818873) — JPMorgan Chase · Taylors, SC, United States
+- [CCB_Data and Analytics_Generic_US_Chase](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818897) — JPMorgan Chase · New York, NY, United States
+- [Part Time (30 Hours) Associate Banker, Costa Mesa, CA - Baker St Branch, Bilingual Spanish Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818901) — JPMorgan Chase · Costa Mesa, CA, United States
+- [Branch Manager - Laguna Beach Market - Aliso Viejo, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818905) — JPMorgan Chase · Aliso Viejo, CA, United States
+- [Relationship Banker - Newport Beach - Santa Ana, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818909) — JPMorgan Chase · Santa Ana, CA, United States
+- [Associate Relationship Banker - Firestone - Firestone, CO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818927) — JPMorgan Chase · Firestone, CO, United States
+- [Branch Operations Lead - Lakeway Blvd and FM 620 - Lakeway, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818928) — JPMorgan Chase · Lakeway, TX, United States
+- [Private Client Banker - Anaheim Hills - Anaheim, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818941) — JPMorgan Chase · Anaheim, CA, United States
+- [Branch Manager - Foothill Blvd Branch -Rialto, CA- Bilingual Spanish Speaking Preferred](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818945) — JPMorgan Chase · Rialto, CA, United States
+- [Vice President-  Business Reporting and Analytics Manager, Chase Auto](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818998) — JPMorgan Chase · New York, NY, United States
+- [Business Development Associate -Startup Banking](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819063) — JPMorgan Chase · San Francisco, CA, United States
+- [Associate Banker, 30 Hours, Fairfax, VA - Shops at Fairfax Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819069) — JPMorgan Chase · Fairfax, VA, United States
+- [National Seed Strategy Associate – Startup Banking](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819077) — JPMorgan Chase · San Francisco, CA, United States
+- [Embedded Finance Senior Business Development Associate - Payments](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819080) — JPMorgan Chase · New York, NY, United States
+- [Branch Manager - Austin Central and Austin South Markets - Austin, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819081) — JPMorgan Chase · Austin, TX, United States
+- [Lead Technical Program Manager - Infrastructure Platform Foundational Services](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819082) — JPMorgan Chase · Plano, TX, United States
+- [Associate Banker, 30 Hours, Jupiter, FL - Indiantown Rd and Palm Rd Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819087) — JPMorgan Chase · Jupiter, FL, United States
+- [Associate - Compliance and Ops Risk Test Sr Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819097) — JPMorgan Chase · Bengaluru, Karnataka, India
+- [Compliance- Sanctions Officer -Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819108) — JPMorgan Chase · Newark, DE, United States
+- [Lead Software Engineer - Java/Python, AI/ML](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819112) — JPMorgan Chase · Bengaluru, Karnataka, India
+- [Part Time (30 Hours) Associate Banker, Omaha, NE - Aksarben Village Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819201) — JPMorgan Chase · Omaha, NE, United States
+- [Associate Relationship Banker - Ventura Village - Minneapolis, MN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819246) — JPMorgan Chase · Minneapolis, MN, United States
+- [Associate Banker, 30 Hours, Lancaster, OH - Lancaster Downtown Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819251) — JPMorgan Chase · Lancaster, OH, United States
+- [Private Client Banker - Washington and Harvard - Minneapolis, MN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819252) — JPMorgan Chase · Minneapolis, MN, United States
+- [Relationship Banker - Monterey Bay Market - Santa Cruz, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819263) — JPMorgan Chase · Santa Cruz, CA, United States
+- [Relationship Banker - Hollister Branch - Hollister, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819283) — JPMorgan Chase · Hollister, CA, United States
+- [Part Time (30 Hours) Associate Banker, Twin Falls, ID - Twin Falls Fred Meyer Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819284) — JPMorgan Chase · Twin Falls, ID, United States
+- [Private Client Banker- Bandera and 1604 Branch- San Antonio, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819287) — JPMorgan Chase · San Antonio, TX, United States
+- [Business Relationship Manager Senior – Vice president](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819288) — JPMorgan Chase · Fort Worth, TX, United States
+- [Relationship Banker - Manhattan Beach Village - Manhattan Beach, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819298) — JPMorgan Chase · Manhattan Beach, CA, United States
+- [Home Lending Manager- Louisville, KY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819303) — JPMorgan Chase · Louisville, KY, United States
+- [Part Time (30 Hour) Associate Banker, Des Peres, MO - Des Peres Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819310) — JPMorgan Chase · Des Peres, MO, United States
+- [Tech Risk and Controls Lead](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819318) — JPMorgan Chase · Dublin, Ireland
+- [Branch Operations Lead - Webster Groves Branch - Webster Groves, MO](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819331) — JPMorgan Chase · Webster Groves, MO, United States
+- [Asset Management - Infrastructure Investments - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819333) — JPMorgan Chase · New York, NY, United States
+- [Part Time (30 Hours) Associate Banker, Riverside, CA - Riverside Central Branch, Bilingual Spanish Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819337) — JPMorgan Chase · Riverside, CA, United States
+- [Part Time (20 Hours) Associate Banker, Delano, CA - Delano Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819338) — JPMorgan Chase · Delano, CA, United States
+- [Part Time (30 Hours) Associate Banker, Moreno Valley, CA - Towngate Blvd Branch, Bilingual Spanish Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819341) — JPMorgan Chase · Moreno Valley, CA, United States
+- [Part Time (20 Hours) Associate Banker, Visalia, CA - Visalia Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819342) — JPMorgan Chase · Visalia, CA, United States
+- [Part Time (30 Hours) Associate Banker, Santa Ana, CA - South Coast Branch, Bilingual Spanish Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819350) — JPMorgan Chase · Santa Ana, CA, United States
+- [Associate Banker, 20 Hours, Romeoville, IL - Romeoville Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819460) — JPMorgan Chase · Romeoville, IL, United States
+- [Auto Commercial Banking Relationship Manager (KS, MO, NE, & IA)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819495) — JPMorgan Chase · Kansas City, KS, United States
+- [Associate Banker- Startup Banking-Healthcare-Life science- Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819506) — JPMorgan Chase · San Diego, CA, United States
+- [U.S. Private Bank - Private Banker - Executive Director](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819508) — JPMorgan Chase · Los Angeles, CA, United States
+- [Associate Banker, 30 Hours, Locust Grove, GA - Locust Grove Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819514) — JPMorgan Chase · Locust Grove, GA, United States
+- [Associate Banker, 30 Hours, Owasso, OK - Owasso Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819554) — JPMorgan Chase · Owasso, OK, United States
+- [Software Engineer III - Java/AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819587) — JPMorgan Chase · Tampa, FL, United States
+- [Executive Director, Channel Execution Transformation and Martech Operations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819602) — JPMorgan Chase · Wilmington, DE, United States
+- [J.P. Morgan Wealth Management - Private Client Investment Associate - Hinsdale, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819618) — JPMorgan Chase · Hinsdale, IL, United States
+- [Branch Manager - Southeast Market - Pearland, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819621) — JPMorgan Chase · Pearland, TX, United States
+- [Software Engineer III - Java/AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819622) — JPMorgan Chase · Tampa, FL, United States
+- [Payment Lifecycle Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819625) — JPMorgan Chase · Bengaluru, Karnataka, India
+- [Transactions Specialist I - Receivable Operations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819634) — JPMorgan Chase · Chicago, IL, United States
+- [Relationship Banker - Peninsula Market - San Francisco, CA and Surrounding Areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819639) — JPMorgan Chase · San Francisco, CA, United States
+- [JPMorgan Wealth Management – Self-Directed Investing Growth Strategy & Execution - Executive Director, Enterprise Initiatives](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819641) — JPMorgan Chase · New York, NY, United States
+- [Branch Operations Lead - Ocean View (New Build) - Ocean View, DE](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819674) — JPMorgan Chase · Rehoboth Beach, DE, United States
+- [Industry Executive-Healthcare, Higher Education & Nonprofit-Executive Director](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819676) — JPMorgan Chase · New York, NY, United States
+- [Branch Operations Lead - Blackwood Clementon Rd (New Build) - Clementon, NJ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819677) — JPMorgan Chase · Clementon, NJ, United States
+- [Part Time (30 Hrs) Associate Banker - Blackwood Clementon Rd (New Build) - Clementon, NJ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819679) — JPMorgan Chase · Clementon, NJ, United States
+- [Part Time (30 Hrs) Associate Banker - Blackwood Clementon Rd (New Build) - Clementon, NJ](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819680) — JPMorgan Chase · Clementon, NJ, United States
+- [Branch Manager - Newport Beach Market - Newport Beach, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819691) — JPMorgan Chase · Newport Beach, CA, United States
+- [Vulnerability Management Operations Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819693) — JPMorgan Chase · Plano, TX, United States
+- [Associate Banker, 30 Hours, Covington, LA - Covington Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819694) — JPMorgan Chase · Covington, LA, United States
+- [Relationship Banker - Shadowridge Branch - Vista, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819697) — JPMorgan Chase · Vista, CA, United States
+- [Commercial Banker - Startup Banking - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819703) — JPMorgan Chase · Los Angeles, CA, United States
+- [Relationship Banker- Portland South Market - West Linn, OR and Surrounding Areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819708) — JPMorgan Chase · West Linn, OR, United States
+- [Relationship Banker-FM 1463 and Spring Green Branch- Katy ,TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819711) — JPMorgan Chase · Katy, TX, United States
+- [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819712) — JPMorgan Chase · Encino, CA, United States
+- [Commercial Banker - Healthcare, Higher Education & Nonprofit - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819714) — JPMorgan Chase · New York, NY, United States
+- [JPMorgan Wealth Management – Growth Strategy & Execution - Vice President, Enterprise Initiatives](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819718) — JPMorgan Chase · New York, NY, United States
+- [Payment Lifecycle Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819741) — JPMorgan Chase · Bengaluru, Karnataka, India
+- [Trading Services Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819755) — JPMorgan Chase · LONDON, United Kingdom
+- [German Speaking Recruiter - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819757) — JPMorgan Chase · Warszawa, Mazowieckie, Poland
+- [German Speaking Recruiter - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819759) — JPMorgan Chase · EDINBURGH, MIDLOTHIAN, United Kingdom
+- [Technology Support Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819770) — JPMorgan Chase · Aurora, CO, United States
+- [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819775) — JPMorgan Chase · New York, NY, United States
+- [Commercial Banker – Innovation Economy Technology Banking – Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819778) — JPMorgan Chase · Toronto, ON, Canada
+- [Business Analysis – Payments Ops Transformation Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819780) — JPMorgan Chase · Sao Paulo, SP, Brazil
+- [Capital Risk - Chief Investment Office Treasury Corporate - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819815) — JPMorgan Chase · Brooklyn, NY, United States
+- [Business Relationship Manager Senior - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819848) — JPMorgan Chase · Encino, CA, United States
+- [Relationship Banker - Fremont Market - Hayward, CA and Surrounding Areas](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819858) — JPMorgan Chase · Hayward, CA, United States
+- [Private Client Banker- Kingwood Branch- Kingwood ,TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819875) — JPMorgan Chase · Kingwood, TX, United States
+- [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819880) — JPMorgan Chase · Wellington, FL, United States
+- [J.P. Morgan Wealth Management - Private Client Advisor - Dallas, TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819882) — JPMorgan Chase · Dallas, TX, United States
+- [Private Client Banker - State and Mulford Branch - Rockford, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819907) — JPMorgan Chase · Rockford, IL, United States
+- [Private Client Banker - Clark and Addison Branch - Chicago, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819908) — JPMorgan Chase · Chicago, IL, United States
+- [Private Client Banker- Kingwood Branch- Kingwood TX](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819909) — JPMorgan Chase · Kingwood, TX, United States
+- [Digital Asset Intelligence Operations Manager - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819913) — JPMorgan Chase · San Antonio, TX, United States
+- [DevOps Software Engineer III - CI/CD Release Automation](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819919) — JPMorgan Chase · Palo Alto, CA, United States
+- [Associate Banker, 30 Hours, Houston, TX - Memorial Villages Branch (Bilingual English and Spanish Required)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819936) — JPMorgan Chase · Houston, TX, United States
+- [Relationship Banker - Raleigh Austin Peay Branch - Memphis, TN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819953) — JPMorgan Chase · Memphis, TN, United States
+- [Commercial & Investment Bank - Corporate Access Coordinator - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819956) — JPMorgan Chase · Central and Western, Hong Kong Island, Hong Kong
+- [Sanctions Lead - Global Financial Crimes Compliance - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820001) — JPMorgan Chase · Newark, DE, United States
+- [DO NOT APPLY - Business Validation Only](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820044) — JPMorgan Chase · San Diego, CA, United States
+- [Teller Lead](https://pnc.wd5.myworkdayjobs.com/External/job/NJ---Wayne/Teller-Lead_R244765-1/apply) — PNC · Wayne, New Jersey, United States of America
 ## Removed postings
 
-- [Marketing Product Management](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014880) — American Express · Bangkok, Central, Thailand
-- [Fraud & Customer Care Specialist (French & English)](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015483) — American Express · Madrid, Spain
-- [Customer Care Professional with advanced English & French  skills - Know Your Customer](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016653) — American Express · BA, Argentina
-- [Compliance Analyst](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016744) — American Express · Bangkok, Central, Thailand
-- [Customer Service Analyst T2-II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016983) — American Express · Gurugram, HR, India
-- [New Accounts Analyst](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017085) — American Express · Gurugram, HR, India
-- [Analyst - Operations](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017268) — American Express · Gurugram, HR, India
-- [Analyst-Compliance](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017316) — American Express · Kuala Lumpur, KUL, Malaysia
-- [Director - Cybersecurity - Data Security Automation & AI Engineering](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017411) — American Express · Phoenix, AZ, United States
-- [Senior Cybersecurity Engineer II - Data Security](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017541) — American Express · Phoenix, AZ, United States
-- [Software Engineer II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017575) — American Express · Phoenix, AZ, United States
-- [Analyst-Compliance; Termination of Accounts](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017827) — American Express · Phoenix, AZ, United States
-- [Analyst-Compliance](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017970) — American Express · Gurugram, HR, India
-- [Senior Financial Analyst](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018266) — American Express · Gurugram, HR, India
-- [Lead Analyst](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018308) — American Express · Gurugram, HR, India
-- [Vice President, Loans Modeling & Analytics (CLO/CFO)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84969) — BNY · Pittsburgh, PA, United States
-- [Lead Data Platform Engineer](https://citi.eightfold.ai/careers/job/859038104842) — Citi · IRVING, Texas, United States of America, JACKSONVILLE, Florida, United States of America, TAMPA, Florida, United States of America
-- [Banamex Ejecutivo de Cta PYME en Distrito GDL Centro](https://citi.eightfold.ai/careers/job/859038233211) — Citi · GUADALAJARA, Jalisco, Mexico
-- [LinuxONE (z/VM and RHEL) Infrastructure Solutions Engineer](https://citi.eightfold.ai/careers/job/859038320515) — Citi · WARSAW, Poland
-- [Engineering and Delivery Lead](https://citi.eightfold.ai/careers/job/859038473364) — Citi · JERSEY CITY, New Jersey, United States of America
-- [Engineering and Delivery Lead](https://citi.eightfold.ai/careers/job/859038484011) — Citi · TAMPA, Florida, United States of America
-- [Fraud Operations Senior Supervisor](https://citi.eightfold.ai/careers/job/859038640424) — Citi · PUNE, Mahārāshtra, India
-- [Early Careers Program Management Senior Analyst](https://citi.eightfold.ai/careers/job/859038863382) — Citi · TAMPA, Florida, United States of America
-- [Equities Electronic Trading Business Analyst Lead, Vice President](https://citi.eightfold.ai/careers/job/859039237269) — Citi · NEW YORK, New York, United States of America
-- [Policy Execution and Oversight 2nd LOD Senior Analyst, Assistant Vice President](https://citi.eightfold.ai/careers/job/859039350035) — Citi · MUMBAI, Mahārāshtra, India
-- [Senior Java, Spring Boot and AI Developer](https://citi.eightfold.ai/careers/job/859039459153) — Citi · PUNE, Mahārāshtra, India
-- [Part-Time Universal Banker (20 Hours), Steinway Street Branch](https://citi.eightfold.ai/careers/job/859039511081) — Citi · ASTORIA, New York, United States of America
-- [Services Global Solution Sales Lead, Industrials - Senior Vice President](https://citi.eightfold.ai/careers/job/859039535081) — Citi · NEW YORK, New York, United States of America, CHICAGO, Illinois, United States of America, IRVING, Texas, United States of America, MIAMI, Florida, United States of America, NEW CASTLE, Delaware, United States of America, TAMPA, Florida, United States of America
-- [XVA Trader, Cross Asset](https://citi.eightfold.ai/careers/job/859039560141) — Citi · PARIS, France
-- [Credit Risk Senior Analyst, Assistant Vice President](https://citi.eightfold.ai/careers/job/859039653254) — Citi · MUMBAI, Mahārāshtra, India
-- [Senior Credit Officer, Commercial Lending — Vice President](https://citi.eightfold.ai/careers/job/859039653344) — Citi · MUMBAI, Mahārāshtra, India
-- [Head Universal Banker, Broadway & Marcy Branch](https://citi.eightfold.ai/careers/job/859039744526) — Citi · BROOKLYN, New York, United States of America
-- [Senior Analyst, Strategy, Data Analytics & Transformation (VP level)](https://morganstanley.eightfold.ai/careers/job/549801668518) — Morgan Stanley · Purchase, New York, United States of America, Alpharetta, Georgia, United States of America, Sandy, Utah, United States of America
-- [Wealth Management Associate](https://morganstanley.eightfold.ai/careers/job/549801829816) — Morgan Stanley · Atlanta, Georgia, United States of America
-- [Finance Associate](https://morganstanley.eightfold.ai/careers/job/549801836617) — Morgan Stanley · Glasgow, United Kingdom
-- [Compensation Accounting - Deferred Compensation - Director (AVP Equivalent)](https://morganstanley.eightfold.ai/careers/job/549801836728) — Morgan Stanley · Glasgow, United Kingdom
-- [Non Producing, Branch Manager](https://morganstanley.eightfold.ai/careers/job/549801973472) — Morgan Stanley · Fort Worth, Texas, United States of America
-- [Institutional Client Specialist, Associate/AVP - Arizona](https://morganstanley.eightfold.ai/careers/job/549802003851) — Morgan Stanley · Tempe, Arizona, United States of America, New York, New York, United States of America, Purchase, New York, United States of America, South Jordan, Utah, United States of America
-- [Investment Management - Trading Assistant, Associate, Singapore](https://morganstanley.eightfold.ai/careers/job/549802008815) — Morgan Stanley · Singapore, Singapore
-- [Markets Intelligence Strategic Initiatives Senior Business Strategy Analyst, Officer](https://statestreet.wd1.myworkdayjobs.com/Global/job/London-England/Markets-Intelligence-Strategic-Initiatives-Senior-Business-Strategy-Analyst--Officer_R-799319-1/apply) — State Street · London, London, United Kingdom
-- [Middle Office - Production Support - Officer](https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Middle-Office---Production-Support---Officer_R-799628-1/apply) — State Street · Bangalore, Karnātaka, India
-- [AI Engineering Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273/apply) — State Street · Cambridge, Massachusetts, United States of America
-- [Corporate Banking Operations, Team Lead](https://statestreet.wd1.myworkdayjobs.com/Global/job/HINJEWADI-PUNE/Corporate-Banking-Operations--Team-Lead_R-801307/apply) — State Street · Pune, Mahārāshtra, India
-- [Middle Office - Manager](https://statestreet.wd1.myworkdayjobs.com/Global/job/Mumbai-India/Middle-Office---Manager_R-801525/apply) — State Street · Mumbai, Mahārāshtra, India
-- [Middle Office - Officer](https://statestreet.wd1.myworkdayjobs.com/Global/job/Hyderabad-India/Middle-Office---Officer_R-801872/apply) — State Street · Hyderabad, Telangāna, India
-- [Senior Threat Hunter](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Minneapolis-MN/Senior-Threat-Hunter_2026-0037256-1/apply) — U.S. Bank · Minneapolis, MN, United States
-- [ARES Product Owner - Operations](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Saint-Paul-MN/ARES-Product-Owner---Operations_2026-0037270/apply) — U.S. Bank · Saint Paul, MN, United States
-- [Change Enablement Risk Lead](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Minneapolis-MN/Change-Enablement-Risk-Lead_2026-0037589-1/apply) — U.S. Bank · Minneapolis, MN, United States
-- [Compliance Team Lead-Mutual Fund](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Milwaukee-WI/Compliance-Team-Lead-Mutual-Fund_2026-0037651/apply) — U.S. Bank · Milwaukee, WI, United States
-- [Senior Funds Transfer Pricing (FTP) Analyst](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Minneapolis-MN/Senior-Funds-Transfer-Pricing--FTP--Analyst_2026-0037796/apply) — U.S. Bank · Minneapolis, MN, United States
-- [Finance Manager](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Cincinnati-OH/Finance-Manager_2026-0037888/apply) — U.S. Bank · Cincinnati, OH, United States
-- [Credit Review Specialist](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Knoxville-TN/Credit-Review-Specialist_2026-0038427/apply) — U.S. Bank · Knoxville, TN, United States
-- [Gateway Support (Tier 1)](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Remote-TN/Gateway-Support--Tier-1-_2026-0038648/apply) — U.S. Bank · Remote, TN, United States
-- [Wealth Management Client Associate](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Pasadena-CA/Wealth-Management-Client-Associate_2026-0038697/apply) — U.S. Bank · Pasadena, CA, United States
-- [Financial & Regulatory Reporting Associate](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Charlotte-NC/Financial---Regulatory-Reporting-Associate_2026-0038975-1/apply) — U.S. Bank · Charlotte, NC, United States
-- [Financial & Regulatory Reporting Senior Associate](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Charlotte-NC/Financial---Regulatory-Reporting-Senior-Associate_2026-0038978-1/apply) — U.S. Bank · Charlotte, NC, United States
-- [Financial & Regulatory Reporting Supervisor](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Charlotte-NC/Financial---Regulatory-Reporting-Supervisor_2026-0038981/apply) — U.S. Bank · Charlotte, NC, United States
-- [Financial and Regulatory Reporting Manager](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Charlotte-NC/Financial-and-Regulatory-Reporting-Manager_2026-0038983/apply) — U.S. Bank · Charlotte, NC, United States
-- [Sr. Relationship Banker-OH Ashtabula Park](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Ashtabula-OH/Sr-Relationship-Banker-OH-Ashtabula-Park_2026-0039179/apply) — U.S. Bank · Ashtabula, OH, United States
-- [Director of Performance Insights & Strategy Branch Banking](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/IRVING-TX/Director-of-Performance-Insights---Strategy-Branch-Banking_R-589183-1) — Wells Fargo · 2 Locations
-- [Personal Banker North Platte](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NORTH-PLATTE-NE/Personal-Banker-North-Platte_R-591429) — Wells Fargo · NORTH PLATTE, NE
-- [Teller North Henry](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/STOCKBRIDGE-GA/Teller-North-Henry_R-592884) — Wells Fargo · STOCKBRIDGE, GA
-- [Model Governance Senior Manager](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Model-Governance-Senior-Manager_R-593481-2) — Wells Fargo · Bengaluru, India
-- [Lead Operations Processor - GTM-1](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/TAGUIG-CITY-00/Lead-Operations-Processor---GTM-1_R-593683) — Wells Fargo · TAGUIG CITY, 00
-- [Teller Brookdale](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/BROOKLYN-CENTER-MN/Teller-Brookdale_R-594424-1) — Wells Fargo · BROOKLYN CENTER, MN
-- [Personal Banker Lemoore CA](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/LEMOORE-CA/Personal-Banker-Lemoore-CA_R-594545) — Wells Fargo · 2 Locations
-- [Associate Bank Financial Advisor](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CORAL-SPRINGS-FL/Associate-Bank-Financial-Advisor_R-594603-1) — Wells Fargo · CORAL SPRINGS, FL
+- [Executive-Operations](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016751) — American Express · Gurugram, HR, India
+- [Senior Cybersecurity Engineer I](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017584) — American Express · AZ, United States
+- [Senior Manager - GFCC Business Data Enablement & Governance](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017639) — American Express · Phoenix, AZ, United States
+- [Team Assistant](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018183) — American Express · Gurugram, HR, India
+- [Senior Architectural and Engineering Lead](https://citi.eightfold.ai/careers/job/859038484005) — Citi · JERSEY CITY, New Jersey, United States of America
+- [Agency MBS Strategist, Vice President](https://citi.eightfold.ai/careers/job/859038717238) — Citi · NEW YORK, New York, United States of America
+- [DART Market Risk Reporting- Vice President](https://citi.eightfold.ai/careers/job/859039037987) — Citi · MUMBAI, Mahārāshtra, India
+- [Apigee API Platform Engineer](https://citi.eightfold.ai/careers/job/859039061549) — Citi · CHENNAI, Tamil Nādu, India
+- [Custody Product Management - Vice President](https://citi.eightfold.ai/careers/job/859039251973) — Citi · Bangkok, Bangkok, Thailand
+- [Application Support Engineer](https://citi.eightfold.ai/careers/job/859039399087) — Citi · PUNE, Mahārāshtra, India
+- [Quality Assurance and User Acceptance Testing Analyst](https://citi.eightfold.ai/careers/job/859039444665) — Citi · Chennai, Tamil Nādu, India
+- [Lead Java Developer- Vice President](https://citi.eightfold.ai/careers/job/859039446182) — Citi · PUNE, Mahārāshtra, India
+- [AI Experience Design – Client Experience & AI Enablement](https://citi.eightfold.ai/careers/job/859039559722) — Citi · DALLAS, Texas, United States of America
+- [Chief Auditor – Banking, International & Client (BIC) - India and Sub-Cluster Head of Audit Indian Sub-Continent & CAE CBNA India, Managing Director](https://citi.eightfold.ai/careers/job/859039562139) — Citi · MUMBAI, India
+- [Officer, Securities & Derivatives Analyst 2](https://citi.eightfold.ai/careers/job/859039723569) — Citi · Sydney, New South Wales, Australia
+- [Software Engineer III - Agentic AI, Java/Python](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210725876) — JPMorgan Chase · Jersey City, NJ, United States
+- [Sr. Lead Software Engineer-Full Stack/Java/AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210752596) — JPMorgan Chase · Tampa, FL, United States
+- [Lead eSoftware engineer, Smart Order Routing C++, Equities Technologies Team](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210761661) — JPMorgan Chase · Singapore
+- [Python Lead Software Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210765078) — JPMorgan Chase · LONDON, United Kingdom
+- [Head of Commercial Banking Learning, Executive Director](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210772047) — JPMorgan Chase · New York, NY, United States
+- [Quant Analytics Associate - Cards](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773697) — JPMorgan Chase · Bengaluru, Karnataka, India
+- [Hiring Event - Part Time Associate Banker Oakland East Shore (30 Hours)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210776083) — JPMorgan Chase · Oakland, CA, United States
+- [Sr Lead Software Engineer - Java, Python, AI/ML](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210781634) — JPMorgan Chase · Jersey City, NJ, United States
+- [Sr Principal Architect- HW Performance](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782001) — JPMorgan Chase · Seattle, WA, United States
+- [Software Engineer III - ServiceNow, Custom Scoped App Development](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782490) — JPMorgan Chase · Hyderabad, Telangana, India
+- [Associate Banker, 30 Hours, Greater Arlington, TX Area - Multiple Locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782948) — JPMorgan Chase · Arlington, TX, United States
+- [Virtual Banker II - Chicago, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783920) — JPMorgan Chase · Chicago, IL, United States
+- [Program Management - Process Improvement - Strategic Transformation - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784790) — JPMorgan Chase · Bengaluru, Karnataka, India
+- [Institutional Investment Solutions – Portfolio Manager, Executive Director](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788979) — JPMorgan Chase · New York, NY, United States
+- [Sr. Lead Software Engineer-Full Stack/Java/AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790858) — JPMorgan Chase · Jersey City, NJ, United States
+- [Branch Manager - Chicago Central South Market - Chicago,  IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210797954) — JPMorgan Chase · Chicago, IL, United States
+- [Software Engineer III - Salesforce Marketing Cloud](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799636) — JPMorgan Chase · Hyderabad, Telangana, India
+- [Generative and Agentic AI Operational Risk Management Lead- Compliance, Conduct and Operational Risk - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800488) — JPMorgan Chase · Brooklyn, NY, United States
+- [J.P. Morgan Wealth Management – Private Client Advisor - Dublin / Powell - Ohio](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800956) — JPMorgan Chase · Dublin, OH, United States
+- [J.P. Morgan Wealth Management – Private Client Advisor - Grove City / Circleville - Ohio](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800958) — JPMorgan Chase · Grove City, OH, United States
+- [Lead Software Engineer - Java, Python, Databases, AI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803289) — JPMorgan Chase · Bengaluru, Karnataka, India
+- [Associate Banker, 30 Hours, Longview, TX - Judson Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803493) — JPMorgan Chase · Longview, TX, United States
+- [Securitized Products Group - Market Risk - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803525) — JPMorgan Chase · New York, NY, United States
+- [J.P. Morgan Wealth Management - Vice President, Client & Employee Virtual Meeting](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805113) — JPMorgan Chase · Jersey City, NJ, United States
+- [Research Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805463) — JPMorgan Chase · Mumbai, Maharashtra, India
+- [JPMorgan Personal Investment – Client Services Manager](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806707) — JPMorgan Chase · Metro Manila, National Capital Region, Philippines
+- [Relationship Banker - Far Hills - Oakwood, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807168) — JPMorgan Chase · Oakwood, OH, United States
+- [Market Director Select – Wealth Management](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807318) — JPMorgan Chase · Houston, TX, United States
+- [Senior Product Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807397) — JPMorgan Chase · Hyderabad, Telangana, India
+- [Stress Testing - Wholesale Credit Risk - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807933) — JPMorgan Chase · Plano, TX, United States
+- [PricingDirect Evaluator - Securitized Products Group - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808330) — JPMorgan Chase · New York, NY, United States
+- [J.P. Morgan Wealth Management – Private Client Advisor - Hilliard, Ohio](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808987) — JPMorgan Chase · Hilliard, OH, United States
+- [Retail Customer Service Account Specialist II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809067) — JPMorgan Chase · San Antonio, TX, United States
+- [Front Office Receptionist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809147) — JPMorgan Chase · Dallas, TX, United States
+- [Senior Manager Software Engineer  - Java/python, Databricks, AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809564) — JPMorgan Chase · Mumbai, Maharashtra, India
+- [Associate Banker, 30 Hours, Nogales, AZ - Nogales Mariposa Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810246) — JPMorgan Chase · Nogales, AZ, United States
+- [Associate Banker, 30 Hours, Nogales, AZ - Nogales Mariposa Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810248) — JPMorgan Chase · Nogales, AZ, United States
+- [Lead Software Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810326) — JPMorgan Chase · Bengaluru, Karnataka, India
+- [Lead Solutions Analyst, Analytics Products](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810582) — JPMorgan Chase · Columbus, OH, United States
+- [Associate Banker, 20 Hours, Mequon, WI - Mequon Pavilions Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810894) — JPMorgan Chase · Mequon, WI, United States
+- [Asset Associate I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811092) — JPMorgan Chase · Metro Manila, National Capital Region, Philippines
+- [GFCC Detect/Report Specialist - III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811232) — JPMorgan Chase · Hyderabad, Telangana, India
+- [GFCC Detect/Report Specialist - III (AML - Transaction Monitoring)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811587) — JPMorgan Chase · Hyderabad, Telangana, India
+- [Regulatory Governance Associate II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812005) — JPMorgan Chase · Wilmington, DE, United States
+- [Operations Manager I - Default Operations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812130) — JPMorgan Chase · Jacksonville, FL, United States
+- [Software Engineer III - Android](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814311) — JPMorgan Chase · Hyderabad, Telangana, India
+- [Software Engineer III - iOS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814313) — JPMorgan Chase · Bengaluru, Karnataka, India
+- [Executive Administrative Assistant](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814828) — JPMorgan Chase · New York, NY, United States
+- [Full Time (40 Hours) Associate Banker, La Habra Branch, La Habra, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817133) — JPMorgan Chase · La Habra, CA, United States
+- [Branch Operations Lead - South Pacific Ave and 10th - San Pedro Ca](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817232) — JPMorgan Chase · San Pedro, CA, United States
+- [Channel Marketing Senior Associate-Audience Management Strategy & Enablement](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817925) — JPMorgan Chase · Chicago, IL, United States
+- [Part Time (30 Hours) Associate Banker, Rancho Santa Margarita, Rancho Santa Margarita, CA Bilingual Spanish Required](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818183) — JPMorgan Chase · Rancho Santa Margarita, CA, United States
+- [Private Client Banker - Hemet Plaza Branch - Hemet, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818192) — JPMorgan Chase · Hemet, CA, United States
+- [Relationship Banker - Eagle Glen Branch - Corona, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818193) — JPMorgan Chase · Corona, CA, United States
+- [Lead eSoftware engineer, Java, Algo Trading, Equities Technologies Team](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818198) — JPMorgan Chase · Singapore
+- [Lead Software Engineer, Java, Order Management System for Equities Trading](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818207) — JPMorgan Chase · Singapore
+- [Software Engineer III - Java](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818218) — JPMorgan Chase · Bengaluru, Karnataka, India
+- [Associate Client Support](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818275) — JPMorgan Chase · Mumbai, Maharashtra, India
+- [Fund Servicing Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818281) — JPMorgan Chase · Bengaluru, Karnataka, India
+- [Treasury/ Chief Investment Office-Operations-Warsaw-2027 ReEntry Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818282) — JPMorgan Chase · Warszawa, Mazowieckie, Poland
+- [Private Client Banker- Hyannis, MA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818298) — JPMorgan Chase · Hyannis, MA, United States
+- [Associate Banker, 30 Hours, Abington, PA - Abington Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818314) — JPMorgan Chase · Abington, PA, United States
+- [Part Time (30 Hours) Associate Banker, Nederland, TX - Nederland Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818333) — JPMorgan Chase · Nederland, TX, United States
+- [Sr Lead Software Engineer - Java/ AI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818373) — JPMorgan Chase · Jersey City, NJ, United States
+- [Associate Banker, 20 Hours, Detroit, MI - Eastern Market Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818379) — JPMorgan Chase · Detroit, MI, United States
+- [Part Time (30 Hours) Associate Banker, Grafton, WI - Grafton Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818385) — JPMorgan Chase · Grafton, WI, United States
+- [Branch Manager - Manhattan Beach Market - Manhattan Beach, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818416) — JPMorgan Chase · Manhattan Beach, CA, United States
+- [Lead Software Engineer - Data Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818432) — JPMorgan Chase · Jersey City, NJ, United States
+- [Part Time (20 Hours) Associate Banker. Grafton, WI - Grafton Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818439) — JPMorgan Chase · Grafton, WI, United States
+- [Associate Banker, 40 Hours, Zionsville, IN - Zionsville Banch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818440) — JPMorgan Chase · Zionsville, IN, United States
+- [Associate Banker, 20 Hours, Elkhart, IN - Concord Mall](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818443) — JPMorgan Chase · Elkhart, IN, United States
+- [Part Time (30 Hour) Associate Banker, Bonita Springs, FL - Midtown at Bonita Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818445) — JPMorgan Chase · Bonita Springs, FL, United States
+- [Part Time (20 Hours) Associate Banker, Germantown, WI - Germantown Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818451) — JPMorgan Chase · Germantown, WI, United States
+- [Associate Banker, 30 Hours, Elkhart, IN - Greenleaf Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818453) — JPMorgan Chase · Elkhart, IN, United States
+- [Content Production Specialist-SEO Content-Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818459) — JPMorgan Chase · Chicago, IL, United States
+- [Associate Banker, 30 Hours, Nappanee, IN -Nappanee Center Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818473) — JPMorgan Chase · Nappanee, IN, United States
+- [Associate Banker, 30 Hours, Arlington, TX - Pioneer Pkwy Branch, (Bilingual in Spanish and English Required)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818503) — JPMorgan Chase · Arlington, TX, United States
+- [Associate Banker, 30 Hours Canfield, OH - Canfield Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818514) — JPMorgan Chase · Canfield, OH, United States
+- [Associate Banker, 20 Hours, Wooster, OH - Walnut St Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818522) — JPMorgan Chase · Wooster, OH, United States
+- [Branch Manager - Presidential Circle - Hollywood, FL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818537) — JPMorgan Chase · Hollywood, FL, United States
+- [Associate Banker, 20 Hours, Wayne, PA - Devon Square Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818560) — JPMorgan Chase · Wayne, PA, United States
+- [Associate Banker, 20 Hours, Wayne, PA -Devon Square Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818562) — JPMorgan Chase · Wayne, PA, United States
+- [Relationship Banker - Sepulveda and La Tijera - Los Angeles, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818563) — JPMorgan Chase · Los Angeles, CA, United States
+- [Relationship Banker - Manhattan Beach Village - Manhattan Beach, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818607) — JPMorgan Chase · Manhattan Beach, CA, United States
+- [Part Time (30 Hours) Associate Banker, Las Vegas, NV - Rainbow and 215 Branch, Bilingual Mandarin Preferred](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818612) — JPMorgan Chase · Las Vegas, NV, United States
+- [Part Time (20 Hours) Associate Banker, Las Vegas, NV - Rainbow and 215 Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818617) — JPMorgan Chase · Las Vegas, NV, United States
+- [Part Time (30 Hours) Associate Banker, Las Vegas, NV - Buffalo and Flamingo Branch, Bilingual Mandarin Preferred](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818618) — JPMorgan Chase · Las Vegas, NV, United States
+- [Payment Lifecycle Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818674) — JPMorgan Chase · Mumbai, Maharashtra, India
+- [Part Time (20 Hour) Associate Banker, Wesley Chapel, NC - Wesley Chapel Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818713) — JPMorgan Chase · Wesley Chapel, NC, United States
+- [Associate Banker, 20 Hours, Greenville, SC - Augusta St and Aberdeen Dr Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818733) — JPMorgan Chase · Greenville, SC, United States
+- [Associate Banker, 30 Hours, Lake Charles, LA - Prien Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818736) — JPMorgan Chase · Lake Charles, LA, United States
+- [Associate Banker, 30 Hours, Pittsburgh, PA - East Liberty Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818738) — JPMorgan Chase · Pittsburgh, PA, United States
+- [Branch Manager - Baton Rouge North Market - Baton Rouge, LA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818740) — JPMorgan Chase · Baton Rouge, LA, United States
+- [Fund Servicing Associate I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818741) — JPMorgan Chase · Mumbai, Maharashtra, India
+- [Part Time (30 Hours) Associate Banker, Aspen, CO - Main and Monarch Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818744) — JPMorgan Chase · Aspen, CO, United States
+- [Quantitative Developer - Wholesale Credit Risk - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818748) — JPMorgan Chase · Jersey City, NJ, United States
+- [Branch Manager - (New Build) Mint Hill Branch - Mint Hill, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818763) — JPMorgan Chase · Mint Hill, NC, United States
+- [Relationship Banker, Wilkes Barre Branch, Wilkes Barre, PA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818765) — JPMorgan Chase · Wilkes Barre, PA, United States
+- [Associate Banker, 20 Hours, Germantown, WI - County Line and Appleton Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818775) — JPMorgan Chase · Germantown, WI, United States
+- [Software Engineer III- Cassandra /AWS/Databricks](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818776) — JPMorgan Chase · Plano, TX, United States
+- [Associate Relationship Banker - Back Bay](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818781) — JPMorgan Chase · Boston, MA, United States
+- [Field Relationship Manager-Payments-Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818810) — JPMorgan Chase · Tempe, AZ, United States
+- [Associate Banker, 30 Hours, Irving, TX - Irving Branch (Bilingual in Spanish and English Required)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818825) — JPMorgan Chase · Irving, TX, United States
+- [Data Product Manager - Data Strategy](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818840) — JPMorgan Chase · Wilmington, DE, United States
+- [Digital Personalization – Shopping, Offers and Account Opening – Product, Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818856) — JPMorgan Chase · Plano, TX, United States
+- [Full-Stack Java React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818865) — JPMorgan Chase · New York, NY, United States
+- [Cybersecurity AI/ML Lead - Data Scientist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818868) — JPMorgan Chase · Mc Lean, VA, United States
+- [Branch Manager - Columbia Shady Brook Branch (New Build) - Columbia, TN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818869) — JPMorgan Chase · Columbia, TN, United States
+- [Associate Banker, 20 Hours, Fort Worth, TX - North Beach Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818871) — JPMorgan Chase · Fort Worth, TX, United States
+- [Associate Banker, 30 Hours, Taylors, SC - Greer Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818879) — JPMorgan Chase · Taylors, SC, United States
+- [Part Time (30 Hours) Associate Banker, Madera, CA - Cleveland & Schnoor Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818885) — JPMorgan Chase · Madera, CA, United States
+- [Private Client Banker - Georgia Northeast - Sugar Hill, GA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818888) — JPMorgan Chase · Sugar Hill, GA, United States
+- [Relationship Banker - (New Build) Calabash Commons - Calabash, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818889) — JPMorgan Chase · Calabash, NC, United States
+- [SEO/AEO Strategy Lead-Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818891) — JPMorgan Chase · Chicago, IL, United States
+- [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818908) — JPMorgan Chase · Fullerton, CA, United States
+- [Private Client Banker - (New Build) Mint Hill - Mint Hill, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818918) — JPMorgan Chase · Mint Hill, NC, United States
+- [Relationship Banker - (New Build) Mint Hill - Mint Hill, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818921) — JPMorgan Chase · Mint Hill, NC, United States
+- [Private Client Banker - (New Build) Jacksonville Branch - Jacksonville, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818929) — JPMorgan Chase · Jacksonville, NC, United States
+- [Associate Banker, 30 Hours, Lowell, IN - Lowell Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818930) — JPMorgan Chase · Lowell, IN, United States
+- [Branch Manager - Northeast Miami Market - Miami, FL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818931) — JPMorgan Chase · Miami, FL, United States
+- [Market Executive-Multinational Corporations Banking-Executive Director](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818932) — JPMorgan Chase · Chicago, IL, United States
+- [Relationship Banker - (New Build) Jacksonville - Jacksonville, NC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818933) — JPMorgan Chase · Jacksonville, NC, United States
+- [Associate Banker, 20 Hours, Miami, FL - Wynwood Branch](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818934) — JPMorgan Chase · Miami, FL, United States
+- [Associate Banker, 30 Hours, Crestwood, IL - Crestwood Branch (Bilingual Spanish and English Required)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818936) — JPMorgan Chase · Crestwood, IL, United States
+- [Associate Banker Floating, 40 Hours, CF ORLANDO SOUTH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818939) — JPMorgan Chase · Kissimmee, FL, United States
+- [Relationship Banker - Foster City Branch - Foster City, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818950) — JPMorgan Chase · Foster City, CA, United States
+- [Lead Software Engineer - Fullstack](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818985) — JPMorgan Chase · Hyderabad, Telangana, India
+- [Software Engineer III - Java Fullstack with Cloud, Insurance](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818986) — JPMorgan Chase · Hyderabad, Telangana, India
+- [Executive Director - Head of Commercial Solutions Business Analytics](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818992) — JPMorgan Chase · New York, NY, United States
+- [Technology Support Lead - Problem Manager](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818994) — JPMorgan Chase · Singapore, Singapore
+- [Administrative Assistant, Commercial & Investment Bank](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818996) — JPMorgan Chase · Tokyo-To, Japan
+- [Software Engineer II - Java Spring Boot + React + AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819007) — JPMorgan Chase · Mumbai, Maharashtra, India
+- [Lead Software Engineer - Java, AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819015) — JPMorgan Chase · Hyderabad, Telangana, India
+- [Sports & Entertainment Payments - Merchant Services Business Development - Executive Director](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819068) — JPMorgan Chase · Chicago, IL, United States
+- [Senior Administrative Assistant](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819106) — JPMorgan Chase · The Woodlands, TX, United States
+- [Drive the Future program - Prospecting Intern](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819113) — JPMorgan Chase · Colombia
+- [Operational Risk Manager - Vice president](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819121) — JPMorgan Chase · Chicago, IL, United States
+- [Branch Manager - North Decatur Corners - Atlanta, GA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819145) — JPMorgan Chase · Atlanta, GA, United States
+- [Compliance and Ops Risk Test Lead - Corporate Sector - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819161) — JPMorgan Chase · Tampa, FL, United States
+- [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819162) — JPMorgan Chase · Berkeley, CA, United States
+- [Private Client Banker - New Build West Palm Bay - Palm Bay , FL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819163) — JPMorgan Chase · Palm Bay, FL, United States
+- [J.P. Morgan Wealth Management – Private Client Advisor - East Rockaway, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819166) — JPMorgan Chase · East Rockaway, NY, United States
+- [Treasury Management Officer - Government - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819181) — JPMorgan Chase · Louisville, KY, United States
+- [Vice President - Business Manager, Commercial Sales Strategy & Execution](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819209) — JPMorgan Chase · Charlotte, NC, United States
+- [Vice President, Auto Commercial Banking Relationship Manager (Midwest)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819224) — JPMorgan Chase · Chicago, IL, United States
+- [Associate Banker- Startup Banking-Healthcare-Life science- Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819244) — JPMorgan Chase · Boston, MA, United States
+- [Associate Banker on the Disruptive Commerce and Internet](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819250) — JPMorgan Chase · Miami, FL, United States
+- [Senior Home Lending Advisor](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819255) — JPMorgan Chase · Plainview, NY, United States
+- [Product Manager - VP](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819259) — JPMorgan Chase · Mexico
+- [Senior Administrative Assistant](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819265) — JPMorgan Chase · Nashville, TN, United States
+- [Business Relationship Manager I - Officer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819278) — JPMorgan Chase · Federal Way, WA, United States
+- [Market Executive- Mid-Corporate Banking- Executive Director](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819302) — JPMorgan Chase · Salt Lake City, UT, United States
+- [Branch Manager - North Palm Beach - Palm Beach Gardens, FL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819312) — JPMorgan Chase · Palm Beach Gardens, FL, United States
+- [U.S. Private Bank – Program Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819326) — JPMorgan Chase · New York, NY, United States
+- [Asset Management - Private Equity Secondaries - Program Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819339) — JPMorgan Chase · New York, NY, United States
+- [Client Service Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819356) — JPMorgan Chase · Tempe, AZ, United States
+- [Private Client Banker - South Park Victoria Drive Branch - Milpitas, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819357) — JPMorgan Chase · Milpitas, CA, United States
+- [J.P. Morgan Wealth Management - Private Client Investment Associate - Santa Clara, CA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819372) — JPMorgan Chase · Santa Clara, CA, United States
+- [Commercial Banker - Innovation Economy Banking, Life Sciences National Portfolio - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819373) — JPMorgan Chase · Dallas, TX, United States
+- [Commercial Banker - Innovation Economy Banking, National Portfolio - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819375) — JPMorgan Chase · Dallas, TX, United States
+- [Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819378) — JPMorgan Chase · Bengaluru, Karnataka, India
+- [Client Documentation Services - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819386) — JPMorgan Chase · Tokyo-To, Japan
+- [International Private Bank, Banker Analyst for China Market, based in Singapore](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819389) — JPMorgan Chase · Singapore, Singapore
+- [Treasury/ Chief Investment Office-Projects-Warsaw-2027 ReEntry Program](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819401) — JPMorgan Chase · Warszawa, Mazowieckie, Poland
+- [CIB - Payments - Corporate Sales Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819411) — JPMorgan Chase · Beijing, China
+- [Senior Home Lending Advisor, New Britain, PA](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819421) — JPMorgan Chase · New Britain, PA, United States
+- [Banker Associate - Mid-Corporate Banking - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819431) — JPMorgan Chase · Boston, MA, United States
+- [Associate - Financial Planning and Analysis](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819432) — JPMorgan Chase · Bengaluru, Karnataka, India
+- [Syndicated Finance Client Manager, Equipment Finance – Capital Advisory Solutions – Executive Director](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819437) — JPMorgan Chase · Dallas, TX, United States
+- [Private Equity Fund Administration - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819443) — JPMorgan Chase · Toronto, ON, Canada
+- [Branch Manager - MHT Central Park West - New York, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819445) — JPMorgan Chase · New York, NY, United States
+- [Relationship Banker - Bloomingdales - New York, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819447) — JPMorgan Chase · New York, NY, United States
+- [Private Client Banker - Boughton and Janes - Bolingbrook, IL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819468) — JPMorgan Chase · Bolingbrook, IL, United States
+- [Applied AI/ML, Python, Cloud- Software Engineer II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819477) — JPMorgan Chase · Jersey City, NJ, United States
+- [Private Bank, Advisor Service Team - Advisor Service Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819486) — JPMorgan Chase · OH, United States
+- [Hiring Event - Part Time Associate Banker Greater Memphis (30 Hours)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819522) — JPMorgan Chase · Memphis, TN, United States
+- [Banker Associate - Commercial Bank – Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819524) — JPMorgan Chase · Atlanta, GA, United States
+- [Product Catalog Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819531) — JPMorgan Chase · Charlotte, NC, United States
+- [Relationship Banker - Barclay St - New York, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819552) — JPMorgan Chase · New York, NY, United States
+- [Relationship Banker - Third Ave and 51st St - New York, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819556) — JPMorgan Chase · New York, NY, United States
+- [Relationship Banker - Chase Center - Cleveland, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819575) — JPMorgan Chase · Cleveland, OH, United States
+- [Hiring Event- Associate Banker, 30 Hours, West Tucson, AZ Area - Multiple Locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819591) — JPMorgan Chase · Tucson, AZ, United States
+- [Hiring Event - Associate Banker, 30 Hours, South Broward, FL Area -East Side](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819609) — JPMorgan Chase · Hollywood, FL, United States
+- [Hiring Event - Associate Banker, 30 Hours, South Broward, FL Area -West Side](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819610) — JPMorgan Chase · Cooper City, FL, United States
+- [Hiring Event - Associate Banker, 30 Hours, Denton, TX Area - Multiple Locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819615) — JPMorgan Chase · Denton, TX, United States
+- [Private Client Banker - Cedar Fairmount - Cleveland Heights, OH](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819619) — JPMorgan Chase · Cleveland Heights, OH, United States
+- [Hiring Event - Associate Banker, 30 Hours, Frisco, TX Area - Multiple Locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819620) — JPMorgan Chase · Frisco, TX, United States
+- [Hiring Event- Associate Banker, 30 Hours, Garland/Rockwall - Multiple Locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819636) — JPMorgan Chase · Garland, TX, United States
+- [Hiring Events - Associate Banker, 30 Hours, West Valley, AZ  - Multiple Locations](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819647) — JPMorgan Chase · Glendale, AZ, United States
+- [Software Engineer III - Java, Springboot and AI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819654) — JPMorgan Chase · Tampa, FL, United States
+- [Vice President, Relationship Manager (High-Net-Worth) - JPMorgan Private Client – New York, NY](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819692) — JPMorgan Chase · New York, NY, United States
+- [Americas Workforce Screening Risk & Investigations - Associate/AVP](https://morganstanley.eightfold.ai/careers/job/549801255350) — Morgan Stanley · Alpharetta, Georgia, United States of America
+- [Workday Support (EDM)_Analyst_HR Solutions (Open)](https://morganstanley.eightfold.ai/careers/job/549801462983) — Morgan Stanley · Bengaluru, Karnataka, India
+- [Benefits Manager - Benefits Administration & Operations](https://morganstanley.eightfold.ai/careers/job/549801463488) — Morgan Stanley · Dallas, Texas, United States of America
+- [Wealth Management Associate](https://morganstanley.eightfold.ai/careers/job/549802001957) — Morgan Stanley · Lawrenceville, New Jersey, United States of America
+- [Institutional Client Specialist, Associate/AVP - Utah](https://morganstanley.eightfold.ai/careers/job/549802004033) — Morgan Stanley · South Jordan, Utah, United States of America, New York, New York, United States of America, Purchase, New York, United States of America, Tempe, Arizona, United States of America
+- [Vice President, Transformation - Financial Crimes Risk](https://morganstanley.eightfold.ai/careers/job/549802004380) — Morgan Stanley · Miami, Florida, United States of America
+- [2027 Executive Relationship Manager](https://morganstanley.eightfold.ai/careers/job/549802005692) — Morgan Stanley · Alpharetta, Georgia, United States of America, Gilbert, Arizona, United States of America, Sandy, Utah, United States of America, Menlo Park, California, United States of America, San Francisco, California, United States of America
+- [Personal Banker](https://pnc.wd5.myworkdayjobs.com/External/job/FL---Clearwater-33765/Personal-Banker_R244334-1/apply) — PNC · Clearwater, Florida, United States of America
+- [Business Analyst - Assistant Manager](https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Data-Services-Engineering---Assistant-Manager_R-796104/apply) — State Street · Bangalore, Karnātaka, India
+- [Program Manager, VP](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Program-Manager--VP_R-800288-1/apply) — State Street · Quincy, Massachusetts, United States of America
+- [Relationship Banker 1 - Van Buren Pointer Trail, AR](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Van-Buren-AR/Relationship-Banker-1---Van-Buren-Pointer-Trail--AR_2026-0037661/apply) — U.S. Bank · Van Buren, AR, United States
+- [Agentic Governance Architect Lead](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Chicago-IL/Agentic-Governance-Architect-Lead_2026-0037721/apply) — U.S. Bank · Chicago, IL, United States
+- [AI Governance & Context Engineering Lead](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Chicago-IL/AI-Governance---Context-Engineering-Lead_2026-0037787/apply) — U.S. Bank · Chicago, IL, United States
+- [Relationship Banker 1 - Kirksville North, MO](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Kirksville-MO/Relationship-Banker-1---Kirksville-North--MO_2026-0037884/apply) — U.S. Bank · Kirksville, MO, United States
+- [Relationship Banker 2 - South End - Charlotte, NC](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Charlotte-NC/Relationship-Banker-2_2026-0038512/apply) — U.S. Bank · Charlotte, NC, United States
+- [Work Coordinator- Collections](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Earth-City-MO/Work-Coordinator--Collections_2026-0038614/apply) — U.S. Bank · Earth City, MO, United States
+- [Call Center Collector](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Remote-KS/Call-Center-Collector_2026-0038806/apply) — U.S. Bank · Remote, KS, United States
+- [Relationship Banker 1 NMLS](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Fairlawn-OH/Relationship-Banker-1-NMLS_2026-0039153-1/apply) — U.S. Bank · Fairlawn, OH, United States
+- [Technology Business Systems Consultant](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Technology-Business-Systems-Consultant_R-561055-1) — Wells Fargo · Hyderabad, India
+- [Teller Part Time Palm Desert](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/PALM-DESERT-CA/Teller-Palm-Desert_R-585761) — Wells Fargo · PALM DESERT, CA
+- [Teller Country Club](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/MIAMI-GARDENS-FL/Teller-Country-Club_R-585948-1) — Wells Fargo · MIAMI GARDENS, FL
+- [Branch Operations Coordinator Manchester Office](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/MANCHESTER-TOWNSHIP-NJ/Branch-Operations-Coordinator-Manchester-Office_R-590075-1) — Wells Fargo · MANCHESTER TOWNSHIP, NJ
+- [Personal Banker Willmar MN](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/WILLMAR-MN/Personal-Banker-Willmar-MN_R-592683) — Wells Fargo · WILLMAR, MN
+- [Personal Banker - Va Beach](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/VIRGINIA-BEACH-VA/Personal-Banker---Va-Beach_R-593307) — Wells Fargo · VIRGINIA BEACH, VA
+- [Lead Specialty Java Software Engineer – Enterprise Data Platforms | Data Marketplace](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/Lead-Specialty-Java-Software-Engineer---Enterprise-Data-Platforms---Data-Marketplace_R-593377) — Wells Fargo · NEW YORK, NY
+- [Belltown Komo Plaza Personal Banker (SAFE)](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SEATTLE-WA/Associate-Personal-Banker--SAFE-_R-593517) — Wells Fargo · SEATTLE, WA
+- [associate loan servicing representative](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/associate-loan-servicing-representative_R-593682) — Wells Fargo · Hyderabad, India
+- [Teller Part Time Satyr Hill](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/PARKVILLE-MD/Teller-Part-Time-Satyr-Hill_R-594103) — Wells Fargo · PARKVILLE, MD
+- [Senior Lead Commercial Banking Relationship Manager](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SALT-LAKE-CITY-UT/Senior-Lead-Commercial-Banking-Relationship-Manager_R-594154) — Wells Fargo · SALT LAKE CITY, UT
+- [Personal Banker - Downtown Gilbert](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/GILBERT-AZ/Personal-Banker---Downtown-Gilbert_R-594226) — Wells Fargo · GILBERT, AZ
+- [Teller Part Time Deerwood](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/JACKSONVILLE-FL/Teller-Part-Time-Deerwood_R-594389) — Wells Fargo · JACKSONVILLE, FL
+- [Lead Commercial Banking Relationship Manager](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/SALT-LAKE-CITY-UT/Lead-Commercial-Banking-Relationship-Manager_R-594489) — Wells Fargo · SALT LAKE CITY, UT
+- [Roving Personal Banker South San Diego](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/BONITA-CA/Roving-Personal-Banker-South-San-Diego_R-594771) — Wells Fargo · 6 Locations

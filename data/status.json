@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-26T12:36:05.289747+00:00",
+  "run_time": "2026-12-27T12:49:12.306745+00:00",
   "first_run_date": "2026-11-21",
-  "days_with_success": 34,
-  "open": 5066,
-  "new_today": 5,
-  "removed_today": 67,
+  "days_with_success": 35,
+  "open": 5062,
+  "new_today": 166,
+  "removed_today": 239,
   "sources": [
     {
       "name": "Edward Jones",
@@ -18,8 +18,8 @@
     },
     {
       "name": "JPMorgan Chase",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 400
     },
     {
       "name": "Bank of America",
@@ -59,7 +59,7 @@
     {
       "name": "State Street",
       "ok": true,
-      "count": 902
+      "count": 900
     },
     {
       "name": "BNY",
@@ -69,7 +69,7 @@
     {
       "name": "American Express",
       "ok": true,
-      "count": 306
+      "count": 302
     },
     {
       "name": "Capital One",
